@@ -1,0 +1,173 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: "Anton", "Arial Narrow", sans-serif;
+  --font-body: "Work Sans", "Helvetica Neue", sans-serif;
+  --font-mono: "JetBrains Mono", "Courier New", monospace;
+  --color-char: 27 20 16;
+  --color-char-light: 42 31 25;
+  --color-char-deep: 18 13 10;
+  --color-flour: 240 234 224;
+  --color-flour-dim: 200 188 168;
+  --color-mozzarella: 232 179 57;
+  --color-basil: 63 107 61;
+  --color-marinara: 122 31 31;
+  --flour: #f0eae0;
+  --crust-track: #2a1f19;
+  --crust-thumb: #c1440e;
+  color-scheme: dark;
+}
+
+:root[data-theme="light"] {
+  --color-char: 248 246 241;
+  --color-char-light: 255 255 255;
+  --color-char-deep: 237 232 224;
+  --color-flour: 42 34 28;
+  --color-flour-dim: 105 93 81;
+  --color-mozzarella: 147 94 0;
+  --color-basil: 37 101 48;
+  --color-marinara: 148 45 45;
+  --flour: #2a221c;
+  --crust-track: #e4ddd2;
+  --crust-thumb: #c1440e;
+  color-scheme: light;
+}
+
+body {
+  font-family: var(--font-body);
+}
+
+.auth-page-background {
+  background-image:
+    linear-gradient(90deg, rgb(18 13 10 / 28%), rgb(18 13 10 / 10%)),
+    url("/hero-pizza-feast.jpg");
+  background-position: center;
+  background-size: cover;
+}
+
+.admin-auth-background {
+  background-image:
+    linear-gradient(90deg, rgb(18 13 10 / 68%), rgb(18 13 10 / 62%)),
+    url("/hero-pizza-feast.jpg");
+  background-position: center;
+  background-size: cover;
+}
+
+.menu-scroll:has(.auth-page-background) {
+  overflow-y: hidden;
+}
+
+:root[data-theme="light"] .auth-page-background {
+  background-image:
+    linear-gradient(90deg, rgb(255 249 237 / 22%), rgb(255 249 237 / 8%)),
+    url("/hero-pizza-feast.jpg");
+}
+
+:root[data-theme="light"] .admin-auth-background {
+  background-image: url("/hero-pizza-feast.jpg");
+}
+
+@media (max-height: 500px) {
+  .admin-login-brand {
+    display: none;
+  }
+
+  .admin-login-card {
+    padding: 1rem;
+  }
+
+  .admin-login-intro {
+    margin-bottom: 0.5rem;
+  }
+
+  .admin-login-form {
+    gap: 0.5rem;
+  }
+
+  .admin-login-input,
+  .admin-login-submit {
+    height: 2.25rem;
+  }
+
+  .admin-login-submit {
+    margin-top: 0.25rem;
+  }
+
+  .admin-login-foot {
+    margin-top: 0.5rem;
+  }
+}
+
+/* ---- Stamped circular badge: the signature element, used for Veg/Non-Veg
+   tags and the logo mark, evokes a pizzeria ink stamp. ---- */
+.stamp {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  border: 2px solid currentColor;
+  position: relative;
+}
+
+.stamp::before {
+  content: "";
+  position: absolute;
+  inset: 3px;
+  border-radius: 9999px;
+  border: 1px dashed currentColor;
+  opacity: 0.5;
+}
+
+/* ---- Order-ticket card: menu items styled like a torn ticket stub ---- */
+.ticket {
+  position: relative;
+  background-color: rgb(var(--color-char-light));
+  border: 1px solid rgb(var(--color-flour) / 0.12);
+}
+
+.ticket::before,
+.ticket::after {
+  content: "";
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  background-color: rgb(var(--color-char));
+  border-radius: 9999px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.ticket::before {
+  left: -8px;
+}
+
+.ticket::after {
+  right: -8px;
+}
+
+/* ---- Chalkboard-style scrollbars for menu sections ---- */
+.menu-scroll {
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--crust-thumb) var(--crust-track);
+}
+
+.menu-scroll::-webkit-scrollbar {
+  width: 8px;
+}
+
+.menu-scroll::-webkit-scrollbar-track {
+  background-color: var(--crust-track);
+  border-radius: 8px;
+}
+
+.menu-scroll::-webkit-scrollbar-thumb {
+  background-color: var(--crust-thumb);
+  border-radius: 8px;
+}
+
+.menu-scroll::-webkit-scrollbar-thumb:hover {
+  background-color: #e0683a;
+}
