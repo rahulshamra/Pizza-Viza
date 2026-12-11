@@ -23,10 +23,9 @@ const SignupPage = () => {
   const handleSubmit = async (e) => {
     e.preventDefault();
     setIsSubmitting(true);
-    const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || "/";
 
     try {
-      const res = await fetch(`${baseUrl}api/auth/signup`, {
+      const res = await fetch("/api/auth/signup", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(form),

@@ -102,7 +102,6 @@ See [.env.example](./.env.example) for a placeholder template.
 | Variable | Required | Purpose |
 | --- | --- | --- |
 | `DB_URL` | Yes | MongoDB connection string. |
-| `NEXT_PUBLIC_BASE_URL` | No | Optional absolute app URL for browser requests. Include a trailing slash, for example `http://localhost:3000/`; same-origin relative URLs are used when omitted. |
 | `JWT_SECRET` | Yes | Signs customer authentication tokens. Use a long, random value. |
 | `ADMIN_JWT_SECRET` | Yes | Signs administrator authentication tokens. Use a different long, random value. |
 | `ADMIN_USERNAME` | Yes | Admin sign-in username. |
@@ -113,10 +112,9 @@ See [.env.example](./.env.example) for a placeholder template.
 | `RAZORPAY_KEY_ID` | For checkout | Razorpay key ID. |
 | `RAZORPAY_KEY_SECRET` | For checkout | Razorpay key secret. Keep this server-side. |
 
-When setting `NEXT_PUBLIC_BASE_URL`, include the final `/` because it is
-concatenated with API paths. The API key ID is sent to the browser for the
-Razorpay checkout widget; never expose `RAZORPAY_KEY_SECRET`, database
-credentials, or JWT secrets.
+Browser API requests use relative same-origin paths. The API key ID is sent to
+the browser for the Razorpay checkout widget; never expose
+`RAZORPAY_KEY_SECRET`, database credentials, or JWT secrets.
 
 ## Available commands
 

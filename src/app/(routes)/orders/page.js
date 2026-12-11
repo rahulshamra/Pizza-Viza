@@ -31,10 +31,9 @@ const OrdersPage = () => {
         setIsLoading(false);
         return;
       }
-      const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || "/";
       try {
         const res = await fetch(
-          `${baseUrl}api/orders?username=${encodeURIComponent(username)}`
+          `/api/orders?username=${encodeURIComponent(username)}`
         );
         const result = await res.json();
         setOrders(result.orderData || []);
