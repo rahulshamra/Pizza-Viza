@@ -1,141 +1,235 @@
 # PizaViza
 
-A food-ordering app built with Next.js 14 (App Router), Redux Toolkit, and
-MongoDB. Browse a menu, filter by Veg/Non-Veg, add items to a cart, check
-out, and view past orders.
+PizaViza is a full-stack food-ordering application built with Next.js. Customers
+can browse a restaurant menu, manage a personal cart, pay through Razorpay, and
+review their orders. Administrators can manage listings and review customer
+ratings. MongoDB stores users, menu listings, carts, and orders.
 
-This is a restructured and redesigned version of the original project —
-same core features, cleaner code, and a new wood-fired/order-ticket visual
-identity in place of the old neon-gradient look.
+## Features
 
-## Getting started
+### Customer experience
 
-```bash
-npm install
-cp .env.example .env   # then fill in DB_URL and JWT_SECRET
-npm run seed            # loads src/data/menu-seed.json into MongoDB
-npm run dev
-```
+- Browse menu items grouped by category.
+- Filter menu items by vegetarian or non-vegetarian type.
+- View product photos, prices, details, and customer ratings.
+- Create an account and sign in with a username and password.
+- Add items to a per-user cart. Adding items requires sign-in; cart changes are
+  saved to MongoDB and restored on a later visit.
+- Change quantities, remove items, and clear the cart.
+- Pay in INR through Razorpay and view order history.
+- Submit or update a rating and review for a product.
+- Switch between dark and light themes. The selected theme is saved in the
+  browser and shared by the customer and admin navigation bars.
 
-Open http://localhost:3000.
+### Admin experience
 
-### Environment variables
+- Sign in at `/admin/login` using the admin credentials configured in `.env`.
+- View menu listings and product ratings.
+- Create listings with one or more images uploaded to Cloudinary.
+- Use the same theme switcher and visual palette as the customer application.
 
-| Variable | Purpose |
+## Technology
+
+- Next.js 14 App Router and React 18
+- JavaScript and Tailwind CSS
+- MongoDB with Mongoose
+- Redux Toolkit for client cart state
+- React Context for client authentication state
+- JSON Web Tokens and bcryptjs for customer authentication
+- Cloudinary for admin listing images
+- Razorpay for checkout
+- `react-hot-toast` for notifications
+
+## Requirements
+
+- Node.js 18.17 or newer (Node.js 20 LTS recommended)
+- npm
+- A MongoDB database (MongoDB Atlas or a local MongoDB server)
+- Cloudinary credentials for admin image uploads
+- Razorpay credentials for payment checkout
+
+## Setup
+
+1. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+2. Create a local environment file from the example:
+
+   **PowerShell**
+
+   ```powershell
+   Copy-Item .env.example .env
+   ```
+
+   **macOS/Linux**
+
+   ```bash
+   cp .env.example .env
+   ```
+
+3. Replace the placeholder values in `.env`. Never commit this file or share its
+   secrets. `.env` is ignored by Git.
+
+4. Make sure MongoDB is reachable. For MongoDB Atlas, add the development
+   machine's public IP address under **Security → Network Access**. In
+   production, allow the application server's outbound IP.
+
+5. Seed the menu if the database needs initial listings:
+
+   ```bash
+   npm run seed
+   ```
+
+   **Warning:** this script deletes all existing `NewListing` documents before
+   inserting the contents of `src/data/menu-seed.json`. Back up data before
+   running it against a database with listings you want to keep.
+
+6. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+7. Open [http://localhost:3000](http://localhost:3000).
+
+## Environment variables
+
+See [.env.example](./.env.example) for a placeholder template.
+
+| Variable | Required | Purpose |
+| --- | --- | --- |
+| `DB_URL` | Yes | MongoDB connection string. |
+| `NEXT_PUBLIC_BASE_URL` | Yes | Absolute app URL used by the home page and some browser requests. Include a trailing slash, for example `http://localhost:3000/`. |
+| `JWT_SECRET` | Yes | Signs customer authentication tokens. Use a long, random value. |
+| `ADMIN_JWT_SECRET` | Yes | Signs administrator authentication tokens. Use a different long, random value. |
+| `ADMIN_USERNAME` | Yes | Admin sign-in username. |
+| `ADMIN_PASSWORD` | Yes | Admin sign-in password. Use a unique, strong password. |
+| `CLOUDINARY_CLOUD_NAME` | For listing uploads | Cloudinary cloud name. |
+| `CLOUDINARY_API_KEY` | For listing uploads | Cloudinary API key. |
+| `CLOUDINARY_API_SECRET` | For listing uploads | Cloudinary API secret. Keep this server-side. |
+| `RAZORPAY_KEY_ID` | For checkout | Razorpay key ID. |
+| `RAZORPAY_KEY_SECRET` | For checkout | Razorpay key secret. Keep this server-side. |
+
+`NEXT_PUBLIC_BASE_URL` is concatenated with API paths in the code, so include
+the final `/`. The API key ID is sent to the browser for the Razorpay checkout
+widget; never expose `RAZORPAY_KEY_SECRET`, database credentials, or JWT secrets.
+
+## Available commands
+
+| Command | Description |
 | --- | --- |
-| `DB_URL` | MongoDB connection string (Atlas or local). |
-| `JWT_SECRET` | Secret used to sign/verify login session tokens. Use a long random string — `openssl rand -base64 48` works well. |
-| `NEXT_PUBLIC_BASE_URL` | Base URL the browser uses to call this app's own API routes, e.g. `http://localhost:3000`. |
-| `RAZORPAY_KEY_ID` | Razorpay key ID used to create checkout orders. It is returned to the browser for the Razorpay widget. |
-| `RAZORPAY_KEY_SECRET` | Razorpay key secret used only by the server to create and verify payments. Never expose or commit it. |
+| `npm run dev` | Run the local development server. |
+| `npm run build` | Create a production build. |
+| `npm start` | Serve a previously built production app. |
+| `npm run lint` | Run the Next.js ESLint checks. |
+| `npm run seed` | Replace menu listings with the seed data. |
 
-Never commit `.env` — it's already in `.gitignore`.
+The home page fetches menu data from MongoDB during rendering. The database must
+be reachable for the home page and for builds that prerender it.
 
-Use the sun/moon control in the navigation bar to switch between light and dark themes. Your choice is saved in this browser.
+## Pages
+
+| URL | Description |
+| --- | --- |
+| `/` | Hero carousel and filterable menu. |
+| `/[id]` | Product details and reviews. |
+| `/signup` | Customer registration. |
+| `/login` | Customer sign-in. |
+| `/cart` | Signed-in customer's cart and checkout. |
+| `/orders` | Customer order history and review submission. |
+| `/admin/login` | Administrator sign-in. |
+| `/admin` | Admin listings and ratings dashboard. |
+
+## API overview
+
+| Method and path | Purpose |
+| --- | --- |
+| `GET /api/menu` | Read menu listings. |
+| `GET /api/productdetails/:id` | Read a product listing. |
+| `POST /api/auth/signup` | Create a customer account. |
+| `POST /api/auth/login` | Authenticate a customer. |
+| `GET /api/cart` | Load the signed-in customer's cart. |
+| `POST /api/cart` | Add an item to the signed-in customer's cart. |
+| `PUT /api/cart` | Save cart quantity or item changes. |
+| `DELETE /api/cart` | Clear the signed-in customer's cart. |
+| `GET /api/orders?username=...` | Read order history for a username. |
+| `POST /api/orders` | Save an order after checkout. |
+| `POST /api/orders/payment/create_order` | Create a Razorpay payment order. |
+| `POST /api/orders/payment/verify` | Verify a Razorpay payment signature. |
+| `POST /api/rating` | Add or update a product rating. |
+| `POST /api/admin/login` | Authenticate an administrator. |
+| `GET /api/admin/listings` | Read admin listing data. |
+| `POST /api/admin/listings` | Create a listing and upload its images. |
+| `POST /api/menu/adddata` | Insert a supplied array of menu listings. |
+
+Cart endpoints require the customer's bearer token. Admin page routes are
+redirected to `/admin/login` when there is no admin token. The menu seeding
+script is the recommended way to load the checked-in sample menu.
+
+## Data models
+
+- **User** — unique username, email, password hash, and rating references.
+- **NewListing** — restaurant and seller names, product details, category,
+  food type, size-based prices, image URLs, and embedded ratings.
+- **Cart** — one cart per user, with product, size, quantity, and unit price
+  information for each cart item.
+- **Order** — username, order data, order/payment dates and payment ID, plus
+  payment status.
 
 ## Project structure
 
-```
+```text
 src/
   app/
-    api/                    API routes, grouped by resource
-      auth/signup/route.js  POST   create an account
-      auth/login/route.js   POST   log in, returns a JWT
-      menu/route.js         GET    list all menu items
-      menu/seed/route.js    POST   bulk-insert menu items (one-off use)
-      orders/route.js       POST   save a checkout, GET fetch order history
-    (routes)/                Pages that share the main layout (route group —
-      cart/page.js            doesn't affect the URL, just organizes files)
-      login/page.js
-      signup/page.js
-      orders/page.js
-    layout.js                Root layout: fonts, providers, nav/footer
-    page.js                  Home page: hero + filterable menu
-    globals.css
-
+    (routes)/
+      [id]/                 Product detail page
+      admin/                Admin dashboard, navigation, and login
+      cart/                 Cart and checkout
+      login/                Customer login
+      orders/               Order history
+      signup/               Customer registration
+    api/                    Next.js API route handlers
+    globals.css              Theme and global styles
+    layout.js                Root providers, navigation, and page shell
+    page.js                  Home page
   components/
-    layout/                 Navbar, Footer
-    home/                   Hero carousel, MenuCard, CategoryFilter
-    cart/                   CartRow
-    ui/                     Small shared pieces: Button, FoodTypeBadge
-
-  store/                    Redux + auth context
-    store.js                configureStore
-    StoreProvider.js        <Provider> wrapper
-    AuthContext.js          React Context for login state
-    slices/cartSlice.js     Cart reducers (add/remove/qty/checkout)
-
+    cart/                    Cart rows and cart synchronization
+    home/                    Hero, menu cards, and menu filters
+    layout/                  Customer navigation and footer
+    ui/                      Shared buttons and food-type badge
+    ListingTab/               Admin listing table
+    RatingTab/                Admin ratings view
+    StatCard/                 Admin summary card
+    Bage/                     Admin food-type badge
+    Stars/                    Star rating display
+    newlistingform/           Admin listing creation form
+  data/menu-seed.json         Sample menu listings
+  hooks/                      Authentication and theme hooks
   lib/
-    db/connect.js           Single cached Mongoose connection helper
-    auth/jwt.js             Sign/verify JWTs
-    auth/password.js        Hash/compare passwords (bcrypt)
-
-  models/                   Mongoose schemas: User, MenuItem, Order
-  data/menu-seed.json       Starter menu data
-  hooks/useAuth.js          Convenience wrapper over AuthContext
-
-scripts/seed-menu.mjs       Standalone script: `npm run seed`
+    auth/                     Password and JWT helpers
+    db/connect.js             Mongoose connection helper
+    Cloudinary/                Image upload helper
+    cart.js                   Browser cart API helper
+  models/                     Mongoose schemas
+  store/                      Redux store, cart slice, and auth context
+public/                       Local images and site assets
+scripts/seed-menu.mjs         MongoDB menu seed script
 ```
 
-### What changed from the original structure
+## Troubleshooting
 
-- API routes were named `api`, `apione`, `apitwo`, `apithree`, `apifour`,
-  `apifinal` with no indication of what each did. They're now grouped by
-  resource: `api/auth/*`, `api/menu*`, `api/orders`.
-- `apithree` (save order) and `apifour` (fetch orders) were merged into one
-  RESTful `api/orders` resource — `POST` to save, `GET` to fetch.
-- The six near-identical copies of `connectDB()` became one shared,
-  connection-cached helper in `lib/db/connect.js`.
-- Password hashing and JWT signing moved into `lib/auth/`, instead of being
-  re-implemented in every route file with a hardcoded secret string.
-- `Redux/`, `wrapper/`, and stray top-level files moved into a single
-  `store/` folder; `CounterSlice` (a leftover name from a tutorial) is now
-  `cartSlice`.
-- An unused duplicate Mongoose model (`cartdata`, identical to the menu
-  schema) was removed.
-- Everything now lives under `src/`, which is the conventional location for
-  app code in a Next.js project and keeps config files at the root
-  uncluttered.
+- **MongoDB connection errors:** check `DB_URL`, cluster status, database
+  credentials, and the Atlas Network Access allowlist. The allowlist must
+  include the machine or server connecting to MongoDB.
+- **Home page cannot load menu:** verify that `NEXT_PUBLIC_BASE_URL` is set and
+  ends with `/`, MongoDB is reachable, and menu listings have been seeded.
+- **Admin uploads fail:** check all Cloudinary variables and confirm the server
+  can reach Cloudinary.
+- **Checkout cannot start:** check the Razorpay key ID and secret, and use
+  credentials for the correct Razorpay mode.
+- **Environment changes have no effect:** restart the Next.js development
+  server after editing `.env`.
 
-### Bugs fixed along the way
-
-- Signup previously saved `localStorage.setItem("token", ...)`'s return
-  value (`undefined`) instead of the actual token, because the variable
-  holding the response was reassigned. Login/signup now go through a single
-  `useAuth().login()` call that stores the token correctly.
-- The login API's `GET` handler referenced an undefined `error` variable
-  in its catch-all path, which would throw a confusing secondary error
-  instead of a clean failure response.
-- Cart line totals were recomputed by dividing the running price by the
-  running quantity to recover a unit price — this drifts after a few
-  updates. Cart items now store `unitPrice` once and compute totals as
-  `qty * unitPrice` wherever needed.
-- The Mongo connection string and JWT secret were committed in a plaintext
-  `.env` file. The repo now ships only `.env.example` with placeholders —
-  **if you're reusing the credentials from the original zip, rotate them**,
-  since they were already exposed.
-
-## Functionality you can add next
-
-A few natural directions, roughly easiest to most involved:
-
-- **Order status** — add a `status` field to the `Order` model
-  (`placed` → `preparing` → `out for delivery` → `delivered`) and show it
-  on the orders page.
-- **Search** — a text input on the home page filtering `menuItems` by name,
-  no backend change needed.
-- **Quantity stepper on the cart page** — already half-built; `CartRow`
-  has increment/decrement wired up.
-- **Admin menu management** — a protected `/admin` page that calls
-  `POST /api/menu/seed` or new `PATCH`/`DELETE` routes on `/api/menu` to
-  edit items without touching MongoDB directly.
-- **Server-verified sessions** — right now the JWT is issued but never
-  checked on protected routes (cart checkout, orders) beyond trusting
-  `localStorage`. Add a middleware or route check that verifies the token
-  via `lib/auth/jwt.js`'s `verifyAuthToken` before trusting the username
-  sent from the client.
-- **Image uploads for menu items** — swap the seed-data `image` URL field
-  for actual file uploads (e.g. via an S3-compatible bucket) if you want to
-  manage your own product photography instead of hot-linking images.
-- **Order confirmation email** — trigger an email (Resend, SendGrid, etc.)
-  from `api/orders`'s `POST` handler after a successful checkout.
