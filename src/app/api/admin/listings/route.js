@@ -6,6 +6,7 @@ import { verifyAdminToken } from "@/lib/auth/jwt";
 import { uploadToCloudinary } from "@/lib/Cloudinary/page";
 import { cookies } from "next/headers";
 
+export const dynamic = "force-dynamic";
 
 export async function GET(req) {
 //  const token = cookies().get("adminToken")?.value;

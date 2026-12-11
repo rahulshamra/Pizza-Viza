@@ -14,7 +14,7 @@ ratings. MongoDB stores users, menu listings, carts, and orders.
 - View product photos, prices, details, and customer ratings.
 - Create an account and sign in with a username and password.
 - Add items to a per-user cart. Adding items requires sign-in; cart changes are
-  saved to MongoDB and restored on a later visit.
+  saved to MongoDB and restored on a later visit .
 - Change quantities, remove items, and clear the cart.
 - Pay in INR through Razorpay and view order history.
 - Submit or update a rating and review for a product.
@@ -102,7 +102,7 @@ See [.env.example](./.env.example) for a placeholder template.
 | Variable | Required | Purpose |
 | --- | --- | --- |
 | `DB_URL` | Yes | MongoDB connection string. |
-| `NEXT_PUBLIC_BASE_URL` | Yes | Absolute app URL used by the home page and some browser requests. Include a trailing slash, for example `http://localhost:3000/`. |
+| `NEXT_PUBLIC_BASE_URL` | No | Optional absolute app URL for browser requests. Include a trailing slash, for example `http://localhost:3000/`; same-origin relative URLs are used when omitted. |
 | `JWT_SECRET` | Yes | Signs customer authentication tokens. Use a long, random value. |
 | `ADMIN_JWT_SECRET` | Yes | Signs administrator authentication tokens. Use a different long, random value. |
 | `ADMIN_USERNAME` | Yes | Admin sign-in username. |
@@ -113,9 +113,10 @@ See [.env.example](./.env.example) for a placeholder template.
 | `RAZORPAY_KEY_ID` | For checkout | Razorpay key ID. |
 | `RAZORPAY_KEY_SECRET` | For checkout | Razorpay key secret. Keep this server-side. |
 
-`NEXT_PUBLIC_BASE_URL` is concatenated with API paths in the code, so include
-the final `/`. The API key ID is sent to the browser for the Razorpay checkout
-widget; never expose `RAZORPAY_KEY_SECRET`, database credentials, or JWT secrets.
+When setting `NEXT_PUBLIC_BASE_URL`, include the final `/` because it is
+concatenated with API paths. The API key ID is sent to the browser for the
+Razorpay checkout widget; never expose `RAZORPAY_KEY_SECRET`, database
+credentials, or JWT secrets.
 
 ## Available commands
 
@@ -127,8 +128,9 @@ widget; never expose `RAZORPAY_KEY_SECRET`, database credentials, or JWT secrets
 | `npm run lint` | Run the Next.js ESLint checks. |
 | `npm run seed` | Replace menu listings with the seed data. |
 
-The home page fetches menu data from MongoDB during rendering. The database must
-be reachable for the home page and for builds that prerender it.
+The home page loads menu data directly from MongoDB at request time, so the
+database must be reachable when serving the application. It is not queried
+during the production build.
 
 ## Pages
 
@@ -224,8 +226,8 @@ scripts/seed-menu.mjs         MongoDB menu seed script
 - **MongoDB connection errors:** check `DB_URL`, cluster status, database
   credentials, and the Atlas Network Access allowlist. The allowlist must
   include the machine or server connecting to MongoDB.
-- **Home page cannot load menu:** verify that `NEXT_PUBLIC_BASE_URL` is set and
-  ends with `/`, MongoDB is reachable, and menu listings have been seeded.
+- **Home page cannot load menu:** verify that MongoDB is reachable and menu
+  listings have been seeded.
 - **Admin uploads fail:** check all Cloudinary variables and confirm the server
   can reach Cloudinary.
 - **Checkout cannot start:** check the Razorpay key ID and secret, and use
