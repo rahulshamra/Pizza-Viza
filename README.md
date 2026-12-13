@@ -179,6 +179,67 @@ script is the recommended way to load the checked-in sample menu.
 - **Order** — username, order data, order/payment dates and payment ID, plus
   payment status.
 
+## Architecture
+
+PizaViza is a modular monolith: the Next.js application serves the customer and
+admin interfaces as well as the backend API route handlers. MongoDB is the
+persistent data store; Razorpay and Cloudinary are external integrations.
+
+```mermaid
+flowchart LR
+  customer[Customer] --> browser
+  admin[Admin] --> browser
+
+  subgraph client[Browser]
+    browser[Next.js and React UI]
+    state[Auth Context and Redux cart]
+    checkout[Razorpay Checkout widget]
+    browser --- state
+    browser --- checkout
+  end
+
+  browser -->|Pages and same-origin API requests| app
+
+  subgraph server[Next.js application server]
+    app[App Router pages and API handlers]
+    helpers[JWT and password helpers<br/>Mongoose connection<br/>Cloudinary upload helper]
+    app --> helpers
+  end
+
+  app -->|Server-rendered menu and API data| mongo[(MongoDB)]
+  app -->|Create payment order and verify signature| razorpay[Razorpay API]
+  checkout <-->|Payment flow| razorpay
+  app -->|Upload listing images| cloudinary[Cloudinary]
+```
+
+### Request and data flow
+
+- **Menu browsing:** the home page loads listings from MongoDB on the server and
+  passes them to the UI. Other menu and product operations use API route
+  handlers.
+- **Customer cart:** Redux holds the cart for the interactive UI. For a signed-in
+  customer, cart API requests send a bearer JWT; the API verifies it and
+  persists that customer's cart in MongoDB.
+- **Checkout:** the browser requests a Razorpay order from the server, opens
+  Razorpay Checkout, and sends the payment response for server-side signature
+  verification. After successful verification, the app saves the order in
+  MongoDB and clears the cart.
+- **Admin listings:** middleware protects admin page navigation. The listing
+  API verifies the admin token, uploads images to Cloudinary, and saves the
+  listing and image URLs in MongoDB.
+
+Customer authentication state is managed in React Context; the Redux Toolkit
+store manages cart state. Customer and admin authentication use separate JWT
+secrets and token handling.
+
+### Interview notes
+
+When presenting the design, describe it as a single Next.js application with
+clear UI, API, shared-library, and data-store responsibilities—not as
+microservices. A production hardening item is to authenticate order read/write
+requests and calculate or validate checkout totals on the server rather than
+trusting client-submitted usernames or amounts.
+
 ## Project structure
 
 ```text
