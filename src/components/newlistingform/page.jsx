@@ -97,18 +97,18 @@ const NewListingForm = ({ onSave, onCancel }) => {
   };
 
   const inputCls =
-    "h-9 px-3 rounded-ticket bg-char-deep border border-flour/20 text-flour text-sm placeholder:text-flour-dim/30 focus:border-tomato outline-none transition-all";
+    "min-h-11 min-w-0 rounded-ticket border border-flour/20 bg-char-deep px-3 text-base text-flour placeholder:text-flour-dim/50 outline-none transition-all focus:border-tomato sm:text-sm";
 
   return (
-    <div className="max-w-xl">
-      <h2 className="text-sm font-semibold text-flour mb-5">New Listing</h2>
+    <div className="w-full max-w-2xl">
+      <h2 className="mb-5 text-base font-semibold text-flour">New Listing</h2>
 
       <form onSubmit={handleSubmit} className="flex flex-col gap-4">
 
         {/* Restaurant */}
-        <div className="bg-char-light border border-flour/10 rounded-ticket p-4 flex flex-col gap-3">
+        <div className="flex flex-col gap-3 rounded-ticket border border-flour/10 bg-char-light p-3 sm:p-4">
           <p className="text-xs font-semibold text-flour-dim uppercase tracking-widest">Restaurant</p>
-          <div className="grid grid-cols-2 gap-3">
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
             <div className="flex flex-col gap-1">
               <label className="text-[11px] text-flour-dim">Restaurant Name *</label>
               <input name="restaurantName" value={form.restaurantName} onChange={handleChange} placeholder="e.g. Slice House" className={inputCls} />
@@ -121,9 +121,9 @@ const NewListingForm = ({ onSave, onCancel }) => {
         </div>
 
         {/* Product */}
-        <div className="bg-char-light border border-flour/10 rounded-ticket p-4 flex flex-col gap-3">
+        <div className="flex flex-col gap-3 rounded-ticket border border-flour/10 bg-char-light p-3 sm:p-4">
           <p className="text-xs font-semibold text-flour-dim uppercase tracking-widest">Product</p>
-          <div className="grid grid-cols-2 gap-3">
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
             <div className="flex flex-col gap-1">
               <label className="text-[11px] text-flour-dim">Product Name *</label>
               <input name="name" value={form.name} onChange={handleChange} placeholder="e.g. Margherita Pizza" className={inputCls} />
@@ -155,9 +155,9 @@ const NewListingForm = ({ onSave, onCancel }) => {
         </div>
 
         {/* Pricing */}
-        <div className="bg-char-light border border-flour/10 rounded-ticket p-4 flex flex-col gap-3">
+        <div className="flex flex-col gap-3 rounded-ticket border border-flour/10 bg-char-light p-3 sm:p-4">
           <p className="text-xs font-semibold text-flour-dim uppercase tracking-widest">Pricing (₹)</p>
-          <div className="grid grid-cols-3 gap-3">
+          <div className="grid grid-cols-1 gap-3 min-[420px]:grid-cols-3">
             {["small", "medium", "large"].map((size) => (
               <div key={size} className="flex flex-col gap-1">
                 <label className="text-[11px] text-flour-dim capitalize">{size}</label>
@@ -172,7 +172,7 @@ const NewListingForm = ({ onSave, onCancel }) => {
         </div>
 
         {/* Images */}
-        <div className="bg-char-light border border-flour/10 rounded-ticket p-4 flex flex-col gap-3">
+        <div className="flex flex-col gap-3 rounded-ticket border border-flour/10 bg-char-light p-3 sm:p-4">
           <div className="flex items-center justify-between">
             <p className="text-xs font-semibold text-flour-dim uppercase tracking-widest">Images *</p>
             {images.length > 0 && (
@@ -209,7 +209,7 @@ const NewListingForm = ({ onSave, onCancel }) => {
                   <button
                     type="button"
                     onClick={() => removeImage(i)}
-                    className="absolute -top-1.5 -right-1.5 w-4 h-4 bg-tomato text-white rounded-full text-[9px] font-bold flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity leading-none"
+                    className="absolute -right-2 -top-2 flex h-7 w-7 items-center justify-center rounded-full bg-tomato text-xs font-bold leading-none text-white opacity-100 transition-opacity sm:h-4 sm:w-4 sm:text-[9px] sm:opacity-0 sm:group-hover:opacity-100"
                     aria-label="Remove image"
                   >
                     ✕

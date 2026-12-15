@@ -51,7 +51,7 @@ export default function ProductDetailsPage() {
 
   if (loading) {
     return (
-      <div className="min-h-screen bg-char-deep flex justify-center items-center text-flour font-display text-xl animate-pulse">
+      <div className="flex min-h-full items-center justify-center bg-char-deep font-display text-xl text-flour animate-pulse">
         Baking your pizza details... 🍕
       </div>
     );
@@ -59,7 +59,7 @@ export default function ProductDetailsPage() {
 
   if (!item) {
     return (
-      <div className="min-h-screen bg-char-deep flex flex-col justify-center items-center text-flour gap-4">
+      <div className="flex min-h-full flex-col items-center justify-center gap-4 bg-char-deep text-flour">
         <p className="font-display text-2xl text-tomato">404: Pizza Not Found!</p>
         <Button onClick={() => router.push("/")} className="px-4 py-2">Back to Menu</Button>
       </div>
@@ -126,26 +126,26 @@ export default function ProductDetailsPage() {
   };
 
   return (
-    <div className="min-h-screen bg-char text-flour px-4 py-8 md:py-16">
+    <div className="min-h-full bg-char px-3 py-5 text-flour sm:px-4 sm:py-8 md:py-12">
       <div className="container mx-auto max-w-6xl">
 
         {/* Back Button */}
         <Button
           onClick={() => router.back()}
-          className="px-6 py-3 text-sm font-bold tracking-wide"
+          className="min-h-11 px-4 py-2.5 text-sm font-bold tracking-wide sm:px-6 sm:py-3"
         >
           ← BACK TO MENU
         </Button>
 
         {/* Main Grid: Product Visuals & Meta */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 bg-char-deep/30 p-6 md:p-8 rounded-ticket border border-flour/5 shadow-2xl backdrop-blur-md">
+        <div className="grid grid-cols-1 gap-5 rounded-ticket border border-flour/5 bg-char-deep/30 p-3 shadow-2xl backdrop-blur-md sm:gap-8 sm:p-6 md:grid-cols-2 md:gap-12 md:p-8">
 
           {/* Left Side: Dynamic Image Array Gallery */}
           <div className="flex flex-col gap-4">
             {/* Main Image Container (Clickable) */}
             <div
               onClick={() => openImageModal(activeImgIndex)}
-              className="relative h-[300px] sm:h-[400px] w-full rounded-ticket overflow-hidden border border-flour/10 shadow-lg cursor-zoom-in group"
+              className="group relative h-[240px] w-full cursor-zoom-in overflow-hidden rounded-ticket border border-flour/10 shadow-lg sm:h-[340px] md:h-[400px]"
             >
               <Image
                 fill
@@ -186,8 +186,8 @@ export default function ProductDetailsPage() {
           {/* Right Side: Configuration & Order Specs */}
           <div className="flex flex-col justify-between gap-6">
             <div>
-              <div className="flex justify-between items-start gap-4 mb-2">
-                <h1 className="font-display text-3xl md:text-4xl tracking-wide text-flour">
+              <div className="mb-2 flex flex-wrap items-start justify-between gap-3">
+                <h1 className="min-w-0 flex-1 break-words font-display text-2xl tracking-wide text-flour sm:text-3xl md:text-4xl">
                   {item.name}
                 </h1>
 
@@ -245,14 +245,14 @@ export default function ProductDetailsPage() {
             </div>
 
             {/* Price Showcase & Action Button */}
-            <div className="flex items-center justify-between p-4 bg-char-deep/40 rounded-ticket border border-flour/5 mt-auto">
+            <div className="mt-auto flex flex-col gap-3 rounded-ticket border border-flour/5 bg-char-deep/40 p-3 sm:flex-row sm:items-center sm:justify-between sm:p-4">
               <div className="flex flex-col">
                 <span className="text-[10px] font-mono text-flour-dim uppercase tracking-widest">Total Price</span>
                 <span className="font-mono text-2xl text-mozzarella font-bold">
                   ₹{qty * currentPrice}
                 </span>
               </div>
-              <Button onClick={handleAddToCart} className="px-6 py-3 text-sm font-bold tracking-wide">
+              <Button onClick={handleAddToCart} className="min-h-11 w-full px-4 py-2.5 text-sm font-bold tracking-wide sm:w-auto sm:px-6 sm:py-3">
                 ADD TO CART
               </Button>
             </div>
@@ -261,9 +261,9 @@ export default function ProductDetailsPage() {
         </div>
 
         {/* Reviews Section */}
-        <div className="mt-10 bg-char-deep/30 p-6 md:p-8 rounded-ticket border border-flour/5 shadow-2xl backdrop-blur-md">
-          <div className="flex items-center justify-between mb-6">
-            <h2 className="font-display text-2xl text-flour tracking-wide">
+        <div className="mt-6 rounded-ticket border border-flour/5 bg-char-deep/30 p-3 shadow-2xl backdrop-blur-md sm:mt-10 sm:p-6 md:p-8">
+          <div className="mb-5 flex flex-wrap items-center justify-between gap-3 sm:mb-6">
+            <h2 className="font-display text-xl tracking-wide text-flour sm:text-2xl">
               Customer Reviews
             </h2>
             <div className="flex items-center gap-1.5 bg-char-deep px-3 py-1 rounded-ticket border border-flour/10 shadow-inner">

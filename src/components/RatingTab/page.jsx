@@ -26,7 +26,7 @@ const RatingsTab = ({ listings = [] }) => {
 
   return (
     <div>
-      <div className="grid grid-cols-3 gap-3 mb-5">
+      <div className="mb-5 grid grid-cols-1 gap-3 sm:grid-cols-3">
         <div className="bg-char-light border border-flour/10 rounded-ticket p-4">
           <p className="text-[10px] uppercase tracking-widest text-flour-dim mb-1">
             Rated Products
@@ -64,17 +64,17 @@ const RatingsTab = ({ listings = [] }) => {
                   onClick={() =>
                     setExpandedId(prev => (prev === l._id ? null : l._id))
                   }
-                  className="w-full flex items-center justify-between px-4 py-3 text-left hover:bg-flour/[0.02] transition-colors"
+                  className="flex min-h-14 w-full flex-col items-start justify-between gap-2 px-3 py-3 text-left transition-colors hover:bg-flour/[0.02] sm:flex-row sm:items-center sm:px-4"
                 >
                   <div className="min-w-0">
-                    <p className="text-sm text-flour font-medium truncate">{l.name}</p>
-                    <span className="text-[10px] bg-mozzarella/8 text-mozzarella border border-mozzarella/20 rounded-full px-2 py-0.5">
+                    <p className="break-words text-sm font-medium text-flour">{l.name}</p>
+                    <span className="mt-1 inline-block max-w-full break-words rounded-full border border-mozzarella/20 bg-mozzarella/8 px-2 py-0.5 text-xs text-mozzarella">
                       {l.restaurantName}
                     </span>
                   </div>
-                  <div className="flex items-center gap-4 flex-shrink-0">
+                  <div className="flex w-full flex-wrap items-center justify-between gap-2 sm:w-auto sm:flex-shrink-0 sm:justify-start sm:gap-4">
                     <Stars value={l.avgStars} />
-                    <span className="text-[11px] text-flour-dim">
+                    <span className="text-xs text-flour-dim">
                       {l.reviewCount} review{l.reviewCount !== 1 ? "s" : ""}
                     </span>
                     <span className="text-flour-dim text-xs">
@@ -97,7 +97,7 @@ const RatingsTab = ({ listings = [] }) => {
                           <Stars value={r.stars} />
                         </div>
                         {r.review && (
-                          <p className="text-[11px] text-flour-dim leading-relaxed">
+                          <p className="text-sm leading-relaxed text-flour-dim">
                             {r.review}
                           </p>
                         )}

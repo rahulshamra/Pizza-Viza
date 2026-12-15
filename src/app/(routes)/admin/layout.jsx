@@ -6,9 +6,9 @@ export const metadata = {
 
 export default function AdminLayout({ children }) {
   return (
-    <div className="h-full overflow-hidden bg-char text-flour selection:bg-tomato selection:text-white">
+    <div className="min-h-full bg-char text-flour selection:bg-tomato selection:text-white">
       <AdminNavbar />
-      <main className="h-full">
+      <main className="min-h-full pt-14">
         {children}
       </main>
     </div>

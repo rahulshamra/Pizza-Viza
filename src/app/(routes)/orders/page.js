@@ -91,7 +91,7 @@ const OrdersPage = () => {
   // LOADING STATE
   if (isLoading) {
     return (
-      <div className="min-h-screen bg-char flex flex-col justify-center items-center text-flour-dim gap-3">
+      <div className="flex min-h-full flex-col items-center justify-center gap-3 bg-char text-flour-dim">
         <Clock className="animate-spin text-tomato" size={24} />
         <p className="font-mono text-xs tracking-widest">Checking the order book…</p>
       </div>
@@ -121,7 +121,7 @@ const OrdersPage = () => {
   }
 
   return (
-    <div className="min-h-screen bg-char pt-[12vh] pb-16 px-4 sm:px-6 lg:px-8 w-full flex flex-col items-center">
+    <div className="flex min-h-full w-full flex-col items-center bg-char px-3 py-6 sm:px-6 sm:py-8 lg:px-8">
       <div className="max-w-4xl w-full flex flex-col gap-8">
 
         {/* PAGE HEADER */}
@@ -149,7 +149,7 @@ const OrdersPage = () => {
                 className="w-full bg-char-light border border-flour/5 rounded-ticket overflow-hidden shadow-xl"
               >
                 {/* MODERN HEADER WITH DATE */}
-                <div className="bg-char-deep px-5 py-3.5 border-b border-flour/5 flex flex-wrap items-center justify-between gap-3">
+                <div                 className="flex flex-wrap items-center justify-between gap-3 border-b border-flour/5 bg-char-deep px-3 py-3 sm:px-5 sm:py-3.5">
                   <div className="flex items-center gap-2 text-flour">
                     <Calendar size={15} className="text-tomato" />
                     <span className="font-mono text-xs md:text-sm font-bold tracking-wide">
@@ -168,7 +168,7 @@ const OrdersPage = () => {
                 </div>
 
                 {/* ITEMS CONTAINER */}
-                <div className="p-5 flex flex-col gap-4 w-full">
+                <div className="flex w-full flex-col gap-4 p-3 sm:p-5">
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4 w-full">
                     {pizzaItems.map((item, itemIndex) => {
                       const currentPrice = item.unitPrice ?? item.price ?? 0;
@@ -178,7 +178,7 @@ const OrdersPage = () => {
                       return (
                         <div
                           key={item._id ? `${item._id}-${itemIndex}` : itemIndex}
-                          className="flex flex-col gap-3 p-3 bg-char-deep border border-flour/5 rounded-xl hover:border-flour/10 transition-colors"
+                          className="flex min-w-0 flex-col gap-3 rounded-xl border border-flour/5 bg-char-deep p-3 transition-colors hover:border-flour/10"
                         >
                           {/* ITEM ROW */}
                           <div className="flex items-center gap-4">
@@ -193,7 +193,7 @@ const OrdersPage = () => {
                             )}
 
                             <div className="flex flex-col gap-0.5 min-w-0">
-                              <h4 className="font-display text-sm md:text-base text-flour truncate">
+                              <h4 className="break-words font-display text-sm text-flour sm:text-base">
                                 {item.name}
                               </h4>
                               <div className="flex items-center gap-2 font-mono text-xs text-flour-dim/60">
@@ -216,7 +216,7 @@ const OrdersPage = () => {
                             ) : (
                               <button
                                 onClick={() => openReviewModal(itemKey, item._id, item.name)}
-                                className="w-full px-3 py-2 text-[10px] font-mono tracking-wider uppercase border border-tomato text-tomato rounded-ticket hover:bg-tomato hover:text-flour transition-all duration-200"
+                                className="min-h-11 w-full rounded-ticket border border-tomato px-3 py-2 text-xs font-mono uppercase tracking-wide text-tomato transition-all duration-200 hover:bg-tomato hover:text-flour"
                               >
                                 Write A Product Review
                               </button>
@@ -229,7 +229,7 @@ const OrdersPage = () => {
                 </div>
 
                 {/* CARD SUMMARY BAR */}
-                <div className="px-5 py-3.5 bg-char/40 border-t border-flour/5 flex items-center justify-between gap-4">
+                <div className="flex items-center justify-between gap-4 border-t border-flour/5 bg-char/40 px-3 py-3.5 sm:px-5">
                   <div className="font-mono text-xs text-flour-dim/80">
                     Total Amount Paid
                   </div>

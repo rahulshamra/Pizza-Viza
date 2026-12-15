@@ -116,7 +116,7 @@ const CartPage = () => {
   // Upgraded Empty State with a Menu Redirect Option
   if (cartItems.length === 0) {
     return (
-      <div className="flex flex-col items-center justify-center mt-32 px-4 text-center">
+      <div className="flex min-h-[60vh] flex-col items-center justify-center px-4 py-10 text-center">
         <h3 className="font-display font-bold text-2xl text-flour tracking-wide mb-4">
           Your cart is empty
         </h3>
@@ -140,24 +140,23 @@ const CartPage = () => {
       <h1 className="font-display text-2xl tracking-widest text-flour mb-6">Your cart</h1>
 
       {/* Table Frame with Bigger Sized Columns */}
-      <div className="border border-flour/10 rounded-ticket overflow-x-auto">
-        <table className="w-full min-w-[600px]">
-          <thead>
+      <div className="overflow-hidden rounded-ticket border border-flour/10">
+        <table className="w-full border-collapse">
+          <thead className="hidden sm:table-header-group">
             <tr className="border-b border-flour/10 bg-char-deep/50">
-              <th className="py-4 px-6 text-left font-mono text-[11px] uppercase tracking-widest text-flour-dim w-2/5">
+              <th className="w-2/5 px-4 py-4 text-left font-mono text-[11px] uppercase tracking-widest text-flour-dim md:px-6">
                 Item
               </th>
-              <th className="py-4 px-6 text-left font-mono text-[11px] uppercase tracking-widest text-flour-dim">
+              <th className="px-4 py-4 text-left font-mono text-[11px] uppercase tracking-widest text-flour-dim md:px-6">
                 Size
               </th>
-              <th className="py-4 px-6 text-left font-mono text-[11px] uppercase tracking-widest text-flour-dim">
+              <th className="px-4 py-4 text-left font-mono text-[11px] uppercase tracking-widest text-flour-dim md:px-6">
                 Qty
               </th>
-              <th className="py-4 px-6 text-left font-mono text-[11px] uppercase tracking-widest text-flour-dim">
+              <th className="px-4 py-4 text-left font-mono text-[11px] uppercase tracking-widest text-flour-dim md:px-6">
                 Price
               </th>
-              {/* Back to using a clean structural delete icon header column */}
-              <th className="py-4 px-6 text-right font-mono text-[11px] uppercase tracking-widest text-flour-dim">
+              <th className="px-4 py-4 text-right font-mono text-[11px] uppercase tracking-widest text-flour-dim md:px-6">
                 Remove
               </th>
             </tr>
@@ -176,7 +175,7 @@ const CartPage = () => {
         {/* Clear cart button */}
         <button
           onClick={handleClearCart}
-          className="flex items-center gap-2 font-body text-xs tracking-wide text-flour-dim hover:text-tomato border border-flour/10 hover:border-tomato/30 rounded-ticket px-4 py-2 transition-all self-start"
+          className="flex min-h-11 items-center justify-center gap-2 self-stretch rounded-ticket border border-flour/10 px-4 py-2 font-body text-xs tracking-wide text-flour-dim transition-all hover:border-tomato/30 hover:text-tomato sm:self-start"
         >
           <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
             <polyline points="3 6 5 6 21 6"/>

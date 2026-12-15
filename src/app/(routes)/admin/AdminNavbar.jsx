@@ -2,7 +2,7 @@
 import React, { useEffect, useState } from "react";
 import { useRouter, usePathname } from "next/navigation";
 import Link from "next/link";
-import { Moon, Sun } from "lucide-react";
+import { LogOut, Moon, Sun } from "lucide-react";
 import { useTheme } from "@/hooks/useTheme";
 import { deleteClientCookie, getClientCookie } from "@/lib/cookies/cookies";
 
@@ -73,9 +73,10 @@ const AdminNavbar = () => {
           {hasToken && (
             <button
               onClick={handleLogout}
-              className="flex items-center gap-1.5 px-3 py-1.5 text-xs text-flour-dim hover:text-tomato border border-flour/10 hover:border-tomato/30 rounded-ticket transition-all group"
+              className="flex min-h-10 items-center gap-1.5 rounded-ticket border border-flour/10 px-2.5 py-1.5 text-xs text-flour-dim transition-all group hover:border-tomato/30 hover:text-tomato sm:px-3"
               aria-label="Log out"
             >
+              <LogOut size={14} />
               <span className="hidden sm:inline">Logout</span>
             </button>
           )}

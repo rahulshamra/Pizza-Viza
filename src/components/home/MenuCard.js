@@ -73,7 +73,7 @@ const MenuCard = ({ item }) => {
         {/* IMAGE CONTAINER FIX: Added explicit border-radius wrapper constraint */}
         <Link 
           href={`/${productRouteId}`} 
-          className="block relative h-[200px] w-full overflow-hidden rounded-t-ticket bg-char-deep/80"
+          className="relative block h-[180px] w-full overflow-hidden rounded-t-ticket bg-char-deep/80 sm:h-[200px]"
         >
           <Image
             fill
@@ -95,7 +95,7 @@ const MenuCard = ({ item }) => {
           {/* Title & Ratings Row */}
           <div className="flex justify-between items-start gap-2">
             <Link href={`/${productRouteId}`} className="hover:text-tomato transition-colors flex-1 min-w-0">
-              <p className="font-display text-lg tracking-wide text-flour truncate">
+              <p className="break-words font-display text-base leading-snug tracking-wide text-flour sm:text-lg">
                 {item.name}
               </p>
             </Link>
@@ -112,7 +112,7 @@ const MenuCard = ({ item }) => {
             </div>
           </div>
 
-          <p className="text-xs text-flour-dim h-10 overflow-hidden line-clamp-2 leading-relaxed">
+          <p className="break-words text-sm leading-5 text-flour-dim">
             {item.description}
           </p>
         </div>
@@ -125,7 +125,7 @@ const MenuCard = ({ item }) => {
         {/* Dropdowns Configuration */}
         <div className="flex justify-between gap-2">
           <select
-            className="bg-char-deep border border-flour/20 rounded-ticket px-2 py-1.5 text-xs flex-1 text-flour focus:outline-none focus:border-tomato cursor-pointer transition-colors"
+            className="min-h-11 min-w-0 flex-1 cursor-pointer rounded-ticket border border-flour/20 bg-char-deep px-2 py-2 text-xs text-flour transition-colors focus:border-tomato focus:outline-none"
             value={qty}
             onChange={(event) => setQty(Number(event.target.value))}
             aria-label="Quantity"
@@ -138,7 +138,7 @@ const MenuCard = ({ item }) => {
           </select>
 
           <select
-            className="bg-char-deep border border-flour/20 rounded-ticket px-2 py-1.5 text-xs flex-1 text-flour focus:outline-none focus:border-tomato uppercase font-mono cursor-pointer transition-colors"
+            className="min-h-11 min-w-0 flex-1 cursor-pointer rounded-ticket border border-flour/20 bg-char-deep px-2 py-2 font-mono text-xs uppercase text-flour transition-colors focus:border-tomato focus:outline-none"
             value={size}
             onChange={(event) => setSize(event.target.value)}
             aria-label="Size"
@@ -153,7 +153,7 @@ const MenuCard = ({ item }) => {
 
         {/* Pricing Layout */}
         <div className="flex items-center justify-between mt-1">
-          <Button onClick={handleAddToCart} className="px-4 py-2 text-[11px] font-bold tracking-wider">
+          <Button onClick={handleAddToCart} className="min-h-11 px-3 py-2 text-xs font-bold tracking-wide sm:px-4 sm:text-[11px] sm:tracking-wider">
             ADD TO CART
           </Button>
           <span className="font-mono text-mozzarella text-lg font-bold tracking-tight">

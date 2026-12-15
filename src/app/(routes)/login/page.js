@@ -44,7 +44,7 @@ const LoginPage = () => {
   };
 
   return (
-    <div className="auth-page-background relative isolate flex h-[calc(92vh-3.5rem)] min-h-0 items-center justify-center overflow-hidden px-4 py-4 selection:bg-tomato selection:text-white">
+    <div className="auth-page-background relative isolate flex min-h-full items-center justify-center px-3 py-6 selection:bg-tomato selection:text-white sm:px-4 sm:py-8">
       <div className="grid w-full max-w-6xl grid-cols-1 items-center gap-4 md:grid-cols-[minmax(0,1fr)_minmax(380px,440px)] md:gap-8 lg:gap-14">
         <section
           aria-labelledby="login-welcome"
@@ -75,7 +75,7 @@ const LoginPage = () => {
           </div>
         </section>
 
-        <div className="ticket group relative mx-auto w-full max-w-[440px] overflow-hidden rounded-ticket border border-flour/25 bg-char-deep/95 p-5 shadow-2xl backdrop-blur-md transition-all duration-300 hover:border-tomato/40 sm:p-7 md:p-9">
+        <div className="ticket group relative mx-auto w-full max-w-[440px] overflow-hidden rounded-ticket border border-flour/25 bg-char-deep/95 p-4 shadow-2xl backdrop-blur-md transition-all duration-300 hover:border-tomato/40 sm:p-7 md:p-9">
           <div className="pointer-events-none absolute -right-12 -top-12 h-28 w-28 rounded-full bg-tomato/10 blur-xl transition-all duration-500 group-hover:bg-tomato/20" />
 
           <div className="relative mb-8 flex items-center gap-4">
@@ -111,7 +111,7 @@ const LoginPage = () => {
                 onChange={handleChange}
                 placeholder="e.g., pizza_lover"
                 required
-                className="h-11 rounded-ticket border border-flour/20 bg-char-deep px-3.5 text-flour placeholder:text-flour-dim/70 outline-none transition-all duration-200 focus:border-tomato focus:ring-1 focus:ring-tomato"
+                className="h-11 rounded-ticket border border-flour/20 bg-char-deep px-3.5 text-base text-flour placeholder:text-flour-dim/70 outline-none transition-all duration-200 focus:border-tomato focus:ring-1 focus:ring-tomato sm:text-sm"
               />
             </div>
 
@@ -130,7 +130,7 @@ const LoginPage = () => {
                 onChange={handleChange}
                 placeholder="••••••••"
                 required
-                className="h-11 rounded-ticket border border-flour/20 bg-char-deep px-3.5 text-flour placeholder:text-flour-dim/70 outline-none transition-all duration-200 focus:border-tomato focus:ring-1 focus:ring-tomato"
+                className="h-11 rounded-ticket border border-flour/20 bg-char-deep px-3.5 text-base text-flour placeholder:text-flour-dim/70 outline-none transition-all duration-200 focus:border-tomato focus:ring-1 focus:ring-tomato sm:text-sm"
               />
             </div>
 

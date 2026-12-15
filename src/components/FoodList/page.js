@@ -1,23 +1,24 @@
 "use client";
-import { useState, useMemo } from "react";
+import { useMemo, useState } from "react";
 import Hero from "../home/Hero";
 import MenuCard from "../home/MenuCard";
 import CategoryFilter from "../home/CategoryFilter";
+
 export default function FoodList({ initialData }) {
- initialData =initialData.Listings;
+  const listings = initialData.Listings;
   const [foodType, setFoodType] = useState("");
   const categoryArray = useMemo(() => {
     const categories = new Set();
-    initialData.forEach((item) => {
+    listings.forEach((item) => {
       if (item.category) categories.add(item.category);
     });
     return [...categories];
-  }, [initialData]);
+  }, [listings]);
 
   return (
     <>
       <Hero />
-      <div className="container mx-auto pb-8">
+      <div className="container mx-auto max-w-7xl pb-8">
         <CategoryFilter active={foodType} onChange={setFoodType} />
 
         {categoryArray.length === 0 && (
@@ -27,13 +28,13 @@ export default function FoodList({ initialData }) {
         )}
 
         {categoryArray.map((category) => (
-          <section key={category} className="mt-6 px-4">
+          <section key={category} className="mt-6 px-3 sm:px-4">
             <h2 className="font-display text-2xl tracking-wide text-flour">
               {category}
             </h2>
             <hr className="border-flour/10 mb-4" />
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2">
-              {initialData
+            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              {listings
                 .filter(
                   (item) =>
                     item.category === category &&

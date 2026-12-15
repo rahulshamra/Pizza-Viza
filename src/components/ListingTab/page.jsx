@@ -2,6 +2,7 @@ import Stars from "../Stars/page";
 import Badge from "../Bage/page";
 import StatCard from "../StatCard/page";
 import { useState } from "react";
+import Image from "next/image";
 
 // rating on each listing is an array: [{ username, stars, review }]
 const getAvgRating = (ratingArr) => {
@@ -75,7 +76,7 @@ const ListingsTab = ({ listings = [], onNew, onDelete }) => {
         </div>
       )}
 
-      <div className="grid grid-cols-3 gap-3 mb-5">
+      <div className="mb-5 grid grid-cols-1 gap-3 sm:grid-cols-3">
         <StatCard label="Total Listings" value={listings.length} />
         <StatCard label="Restaurants" value={[...new Set(listings.filter(l => l).map(l => l.restaurantName))].length} accent="tomato" />
         <StatCard label="Avg Price" value={`₹${avgPrice}`} />
@@ -92,8 +93,9 @@ const ListingsTab = ({ listings = [], onNew, onDelete }) => {
         {listings.length === 0 ? (
           <p className="px-4 py-8 text-center text-xs text-flour-dim">No listings yet.</p>
         ) : (
-          <div className="overflow-x-auto">
-            <table className="w-full border-collapse">
+          <>
+            <div className="hidden overflow-x-auto sm:block">
+              <table className="w-full min-w-[900px] border-collapse">
               <thead>
                 <tr className="border-b border-flour/10">
                   {["Image", "Product", "Restaurant", "Category", "Type", "Small", "Medium", "Large", "Rating", "Actions"].map(h => (
@@ -144,8 +146,68 @@ const ListingsTab = ({ listings = [], onNew, onDelete }) => {
                   </tr>
                 ))}
               </tbody>
-            </table>
-          </div>
+              </table>
+            </div>
+            <div className="grid gap-3 p-3 sm:hidden">
+              {listings.filter(Boolean).map((listing, index) => (
+                <article
+                  key={listing._id ?? index}
+                  className="rounded-ticket border border-flour/10 bg-char-deep/50 p-3"
+                >
+                <div className="flex min-w-0 items-start gap-3">
+                  {listing.images?.length > 0 && (
+                    <button
+                      type="button"
+                      onClick={() => openLightbox(listing.images, 0)}
+                      className="relative h-16 w-16 shrink-0 overflow-hidden rounded-ticket border border-flour/10"
+                      aria-label={`View ${listing.name} image`}
+                    >
+                      <Image
+                        fill
+                        src={listing.images[0]}
+                        alt={listing.name}
+                        sizes="64px"
+                        className="object-cover"
+                      />
+                    </button>
+                  )}
+                  <div className="min-w-0 flex-1">
+                    <h3 className="break-words text-sm font-semibold leading-5 text-flour">
+                      {listing.name}
+                    </h3>
+                    <p className="mt-1 break-words text-xs leading-5 text-flour-dim">
+                      {listing.restaurantName}
+                    </p>
+                    <div className="mt-2">
+                      <Stars value={getAvgRating(listing.rating)} />
+                    </div>
+                  </div>
+                  <button
+                    onClick={() => handleDelete(listing)}
+                    disabled={deletingId === listing._id}
+                    className="min-h-10 shrink-0 rounded-ticket border border-tomato/40 px-2.5 text-xs text-tomato transition-colors hover:bg-tomato/10 disabled:opacity-40"
+                  >
+                    {deletingId === listing._id ? "Deleting…" : "Delete"}
+                  </button>
+                </div>
+                <div className="mt-3 grid grid-cols-2 gap-x-3 gap-y-2 border-t border-flour/10 pt-3 text-xs">
+                  <p className="break-words text-flour-dim">
+                    <span className="text-flour/60">Category: </span>{listing.category}
+                  </p>
+                  <p className="text-flour-dim">
+                    <span className="text-flour/60">Type: </span>{listing.foodType}
+                  </p>
+                  <p className="col-span-2 break-words font-mono text-flour-dim">
+                    {[listing.price?.small, listing.price?.medium, listing.price?.large]
+                      .filter((price) => price != null)
+                      .map((price) => `₹${price}`)
+                      .join(" / ") || "No prices"}
+                  </p>
+                </div>
+                </article>
+              ))}
+            </div>
+          </>
         )}
       </div>
     </div>

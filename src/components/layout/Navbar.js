@@ -36,22 +36,22 @@ const Navbar = () => {
 
   return (
     <>
-      <header className="fixed top-0 left-0 right-0 z-50 h-14 bg-char-deep/90 backdrop-blur-md border-b border-flour/10 flex items-center px-5 sm:px-8 gap-4">
+      <header className="fixed left-0 right-0 top-0 z-50 flex h-14 items-center gap-2 border-b border-flour/10 bg-char-deep/90 px-3 backdrop-blur-md sm:gap-4 sm:px-5 md:px-8">
 
         {/* Logo — same dimensions, font thoda bada */}
-        <Link href="/" className="flex items-center gap-3 group">
-          <div className="stamp w-8 h-8 text-tomato text-xs font-display tracking-tight shrink-0 transition-transform group-hover:rotate-12">
+        <Link href="/" className="group flex shrink-0 items-center gap-2 sm:gap-3">
+          <div className="stamp h-7 w-7 shrink-0 text-[10px] font-display tracking-tight text-tomato transition-transform group-hover:rotate-12 sm:h-8 sm:w-8 sm:text-xs">
             PV
           </div>
-          <span className="font-display text-base sm:text-xl tracking-widest text-flour group-hover:text-tomato transition-colors">
+          <span className="font-display text-sm tracking-wider text-flour transition-colors group-hover:text-tomato sm:text-xl sm:tracking-widest">
             PizaViza
           </span>
         </Link>
 
-        <div className="h-4 w-px bg-flour/10 flex-shrink-0" />
+        <div className="hidden h-4 w-px flex-shrink-0 bg-flour/10 sm:block" />
 
         {/* Right side */}
-        <div className="ml-auto flex items-center gap-4 sm:gap-5">
+        <div className="ml-auto flex shrink-0 items-center gap-2 sm:gap-4">
           <button
             type="button"
             onClick={toggleTheme}
@@ -66,7 +66,8 @@ const Navbar = () => {
               {/* Cart */}
               <Link
                 href="/cart"
-                className="relative flex items-center gap-1.5 font-body text-xs sm:text-sm tracking-wide text-flour-dim hover:text-tomato transition-colors group pr-1.5"
+                className="group relative flex items-center gap-1.5 pr-1.5 font-body text-xs tracking-wide text-flour-dim transition-colors hover:text-tomato sm:text-sm"
+                aria-label={`Cart${cartCount > 0 ? `, ${cartCount} items` : ""}`}
               >
                 <ShoppingBag size={17} className="group-hover:animate-bounce shrink-0" />
                 <span className="hidden sm:inline relative">
@@ -159,7 +160,7 @@ const Navbar = () => {
             <div className="flex items-center gap-3">
               <Link
                 href="/login"
-                className="flex items-center gap-1.5 font-body text-sm tracking-wide text-flour-dim hover:text-tomato transition-colors"
+                className="flex min-h-10 items-center gap-1 font-body text-xs tracking-wide text-flour-dim transition-colors hover:text-tomato sm:gap-1.5 sm:text-sm"
               >
                 <LogIn size={15} />
                 <span>Log in</span>
@@ -167,7 +168,7 @@ const Navbar = () => {
 
               <Link
                 href="/signup"
-                className="flex items-center gap-1.5 font-body text-sm tracking-wide bg-tomato hover:bg-tomato-dark text-flour font-semibold px-3.5 py-1.5 rounded-ticket transition-all"
+                className="flex min-h-9 items-center gap-1 rounded-ticket bg-tomato px-2.5 py-1.5 font-body text-xs font-semibold tracking-wide text-flour transition-all hover:bg-tomato-dark sm:gap-1.5 sm:px-3.5 sm:text-sm"
               >
                 <UserPlus size={15} />
                 <span>Sign up</span>
@@ -180,7 +181,7 @@ const Navbar = () => {
       {/* Mobile menu */}
       {hasToken && menuOpen && (
         <div className="fixed top-14 left-0 right-0 z-40 bg-char-deep/95 backdrop-blur-md border-b border-flour/10 md:hidden">
-          <nav className="flex flex-col py-2 px-5 gap-1">
+          <nav className="flex flex-col gap-1 px-4 py-2 sm:px-5">
             <div className="px-2 py-2 mb-1 border-b border-flour/10">
               <p className="text-[9px] font-mono uppercase tracking-widest text-flour-dim">Signed in as</p>
               <p className="text-sm font-display tracking-wide text-flour truncate mt-0.5">{username || "Guest"}</p>

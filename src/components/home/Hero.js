@@ -43,7 +43,7 @@ const Hero = () => {
     >
       {SLIDES.map((slide, index) => (
         <div
-          className="relative h-[52vh] min-h-[360px] max-h-[640px] w-full overflow-hidden text-left"
+          className="relative h-[44vh] min-h-[280px] max-h-[560px] w-full overflow-hidden text-left sm:h-[48vh] sm:min-h-[320px] lg:h-[52vh] lg:max-h-[640px]"
           key={slide.src}
         >
           <Image
@@ -56,15 +56,15 @@ const Hero = () => {
             alt={slide.alt}
           />
           <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/35 to-transparent" />
-          <div className="absolute inset-0 flex items-end px-6 pb-16 sm:px-10 md:items-center md:px-16 md:pb-0 lg:px-24">
+          <div className="absolute inset-0 flex items-end px-4 pb-12 sm:px-8 sm:pb-14 md:items-center md:px-12 md:pb-0 lg:px-24">
             <div className="max-w-2xl text-white">
-              <p className="mb-3 font-mono text-[10px] font-bold uppercase tracking-[0.3em] text-orange-200 sm:text-xs">
+              <p className="mb-2 font-mono text-[11px] font-bold uppercase tracking-[0.2em] text-orange-200 sm:mb-3 sm:text-xs sm:tracking-[0.3em]">
                 {slide.eyebrow}
               </p>
               <h2 className="font-display text-3xl leading-tight tracking-wide sm:text-4xl md:text-5xl lg:text-6xl">
                 {slide.title}
               </h2>
-              <p className="mt-4 max-w-lg text-sm leading-relaxed text-white/85 sm:text-base">
+              <p className="mt-3 max-w-lg text-sm leading-relaxed text-white/90 sm:mt-4 sm:text-base">
                 {slide.description}
               </p>
             </div>

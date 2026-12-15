@@ -1,453 +1,2242 @@
 [
   {
-    "restaurantName": "Royal Spice Kitchen",
-    "sellerName": "Rajesh Sharma",
-    "name": "Butter Chicken",
+    "restaurantName": "Tandoor Tales",
+    "sellerName": "Manoj Gupta",
+    "name": "Dal Makhani",
     "category": "North Indian",
-    "foodType": "Non-Veg",
-    "description": "Tender tandoori chicken simmered in a rich, creamy tomato and butter gravy with aromatic spices.",
-    "price": { "small": 220, "medium": 360, "large": 520 },
+    "foodType": "Veg",
+    "description": "Slow-cooked black lentils finished with butter and fresh cream.",
+    "price": {
+      "small": 170,
+      "medium": 265,
+      "large": 355
+    },
     "images": [
       "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=800"
     ],
     "rating": [
-      { "username": "aarav_k", "stars": 5, "review": "Rich gravy and super tender chicken." },
-      { "username": "neha_m", "stars": 4, "review": "Great taste, slightly sweet." }
+      {
+        "username": "aarav_a",
+        "stars": 4,
+        "review": "Tasted great and arrived hot."
+      },
+      {
+        "username": "siddharth_b",
+        "stars": 5,
+        "review": "Portion size was generous."
+      }
     ]
   },
   {
-    "restaurantName": "Royal Spice Kitchen",
-    "sellerName": "Rajesh Sharma",
-    "name": "Paneer Tikka Masala",
+    "restaurantName": "Tandoor Tales",
+    "sellerName": "Manoj Gupta",
+    "name": "Kadai Paneer",
     "category": "North Indian",
     "foodType": "Veg",
-    "description": "Char-grilled cottage cheese cubes cooked in a spiced onion-tomato masala.",
-    "price": { "small": 190, "medium": 310, "large": 450 },
+    "description": "Paneer tossed with crushed kadai masala, capsicum and onions.",
+    "price": {
+      "small": 200,
+      "medium": 310,
+      "large": 420
+    },
     "images": [
       "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=800"
     ],
     "rating": [
-      { "username": "priya_v", "stars": 5, "review": "Smoky paneer and perfect spice balance." }
+      {
+        "username": "priya_b",
+        "stars": 5,
+        "review": "Value for money, will reorder."
+      },
+      {
+        "username": "tanya_c",
+        "stars": 5,
+        "review": "Loved it, highly recommended."
+      }
     ]
   },
   {
-    "restaurantName": "Nizam's Biryani House",
-    "sellerName": "Imran Khan",
-    "name": "Hyderabadi Chicken Dum Biryani",
+    "restaurantName": "Tandoor Tales",
+    "sellerName": "Manoj Gupta",
+    "name": "Chicken Tikka Masala",
+    "category": "North Indian",
+    "foodType": "Non-Veg",
+    "description": "Smoky chicken tikka in a spiced tomato-onion gravy.",
+    "price": {
+      "small": 230,
+      "medium": 355,
+      "large": 485
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=800"
+    ],
+    "rating": [
+      {
+        "username": "dev_c",
+        "stars": 5,
+        "review": "Perfect flavour balance."
+      },
+      {
+        "username": "isha_d",
+        "stars": 4,
+        "review": "Delicious and well seasoned."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Tandoor Tales",
+    "sellerName": "Manoj Gupta",
+    "name": "Palak Paneer",
+    "category": "North Indian",
+    "foodType": "Veg",
+    "description": "Soft paneer cubes in a smooth, lightly spiced spinach gravy.",
+    "price": {
+      "small": 190,
+      "medium": 295,
+      "large": 400
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=800"
+    ],
+    "rating": [
+      {
+        "username": "kunal_d",
+        "stars": 4,
+        "review": "Good taste but slightly average packaging."
+      },
+      {
+        "username": "varun_e",
+        "stars": 5,
+        "review": "Tastes homemade and fresh."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Biryani Junction",
+    "sellerName": "Faisal Qureshi",
+    "name": "Mutton Dum Biryani",
     "category": "Biryani",
     "foodType": "Non-Veg",
-    "description": "Long-grain basmati rice slow-cooked on dum with saffron, caramelized onions, and marinated chicken.",
-    "price": { "small": 240, "medium": 390, "large": 580 },
+    "description": "Tender mutton and basmati rice sealed and slow-cooked on dum.",
+    "price": {
+      "small": 300,
+      "medium": 465,
+      "large": 630
+    },
     "images": [
       "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=800"
     ],
     "rating": [
-      { "username": "rohit_s", "stars": 5, "review": "Authentic Hyderabadi aroma and taste." }
+      {
+        "username": "divya_e",
+        "stars": 5,
+        "review": "Quick delivery and great quality."
+      },
+      {
+        "username": "simran_f",
+        "stars": 5,
+        "review": "Fresh ingredients, nicely packed."
+      }
     ]
   },
   {
-    "restaurantName": "Nizam's Biryani House",
-    "sellerName": "Imran Khan",
-    "name": "Subz Dum Biryani",
+    "restaurantName": "Biryani Junction",
+    "sellerName": "Faisal Qureshi",
+    "name": "Egg Biryani",
     "category": "Biryani",
-    "foodType": "Veg",
-    "description": "Fragrant basmati rice layered with seasonal vegetables, mint, and whole spices.",
-    "price": { "small": 180, "medium": 290, "large": 420 },
+    "foodType": "Egg",
+    "description": "Aromatic basmati layered with spiced masala eggs and fried onions.",
+    "price": {
+      "small": 170,
+      "medium": 265,
+      "large": 355
+    },
     "images": [
       "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=800"
     ],
     "rating": [
-      { "username": "ananya_r", "stars": 4, "review": "Flavorful and comes with great raita." }
+      {
+        "username": "pooja_f",
+        "stars": 5,
+        "review": "Tasted great and arrived hot."
+      },
+      {
+        "username": "nisha_g",
+        "stars": 4,
+        "review": "Portion size was generous."
+      }
     ]
   },
   {
-    "restaurantName": "Oven Story Express",
-    "sellerName": "Vikram Mehta",
-    "name": "Margherita Pizza",
+    "restaurantName": "Biryani Junction",
+    "sellerName": "Faisal Qureshi",
+    "name": "Paneer Tikka Biryani",
+    "category": "Biryani",
+    "foodType": "Veg",
+    "description": "Grilled paneer tikka layered with saffron rice and mint.",
+    "price": {
+      "small": 210,
+      "medium": 325,
+      "large": 440
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=800"
+    ],
+    "rating": [
+      {
+        "username": "aditya_g",
+        "stars": 4,
+        "review": "Value for money, will reorder."
+      },
+      {
+        "username": "ria_h",
+        "stars": 5,
+        "review": "Loved it, highly recommended."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Biryani Junction",
+    "sellerName": "Faisal Qureshi",
+    "name": "Lucknowi Chicken Biryani",
+    "category": "Biryani",
+    "foodType": "Non-Veg",
+    "description": "Mild, fragrant Awadhi-style biryani with juicy chicken pieces.",
+    "price": {
+      "small": 250,
+      "medium": 390,
+      "large": 525
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=800"
+    ],
+    "rating": [
+      {
+        "username": "kavya_h",
+        "stars": 5,
+        "review": "Perfect flavour balance."
+      },
+      {
+        "username": "manav_i",
+        "stars": 5,
+        "review": "Delicious and well seasoned."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Pizza Palace",
+    "sellerName": "Rahul Bhatia",
+    "name": "Farmhouse Pizza",
     "category": "Pizza",
     "foodType": "Veg",
-    "description": "Classic hand-tossed crust topped with San Marzano tomato sauce, fresh mozzarella, and basil.",
-    "price": { "small": 199, "medium": 349, "large": 549 },
+    "description": "Loaded with capsicum, onion, tomato, mushroom and sweet corn.",
+    "price": {
+      "small": 229,
+      "medium": 355,
+      "large": 480
+    },
     "images": [
       "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800"
     ],
     "rating": [
-      { "username": "kabir_d", "stars": 5, "review": "Crispy crust and stretchy cheese." }
+      {
+        "username": "yash_i",
+        "stars": 5,
+        "review": "Good taste but slightly average packaging."
+      },
+      {
+        "username": "aarav_j",
+        "stars": 4,
+        "review": "Tastes homemade and fresh."
+      }
     ]
   },
   {
-    "restaurantName": "Oven Story Express",
-    "sellerName": "Vikram Mehta",
-    "name": "Pepperoni Feast Pizza",
+    "restaurantName": "Pizza Palace",
+    "sellerName": "Rahul Bhatia",
+    "name": "Paneer Tikka Pizza",
     "category": "Pizza",
-    "foodType": "Non-Veg",
-    "description": "Loaded with crispy chicken pepperoni, extra mozzarella, and oregano seasoning.",
-    "price": { "small": 279, "medium": 449, "large": 699 },
+    "foodType": "Veg",
+    "description": "Tandoori paneer, onions and capsicum on a cheesy base.",
+    "price": {
+      "small": 259,
+      "medium": 400,
+      "large": 545
+    },
     "images": [
       "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800"
     ],
     "rating": [
-      { "username": "dev_p", "stars": 4, "review": "Generous pepperoni slices." }
+      {
+        "username": "tara_j",
+        "stars": 4,
+        "review": "Quick delivery and great quality."
+      },
+      {
+        "username": "priya_k",
+        "stars": 5,
+        "review": "Fresh ingredients, nicely packed."
+      }
     ]
   },
   {
-    "restaurantName": "Smash & Grill",
-    "sellerName": "Arjun Nair",
-    "name": "Classic Double Cheese Burger",
+    "restaurantName": "Pizza Palace",
+    "sellerName": "Rahul Bhatia",
+    "name": "BBQ Chicken Pizza",
+    "category": "Pizza",
+    "foodType": "Non-Veg",
+    "description": "Smoky BBQ sauce, grilled chicken, onions and mozzarella.",
+    "price": {
+      "small": 289,
+      "medium": 450,
+      "large": 605
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800"
+    ],
+    "rating": [
+      {
+        "username": "rahul_k",
+        "stars": 5,
+        "review": "Tasted great and arrived hot."
+      },
+      {
+        "username": "dev_l",
+        "stars": 5,
+        "review": "Portion size was generous."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Pizza Palace",
+    "sellerName": "Rahul Bhatia",
+    "name": "Four Cheese Pizza",
+    "category": "Pizza",
+    "foodType": "Veg",
+    "description": "Mozzarella, cheddar, parmesan and processed cheese blend.",
+    "price": {
+      "small": 299,
+      "medium": 465,
+      "large": 630
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800"
+    ],
+    "rating": [
+      {
+        "username": "neha_l",
+        "stars": 5,
+        "review": "Value for money, will reorder."
+      },
+      {
+        "username": "kunal_m",
+        "stars": 4,
+        "review": "Loved it, highly recommended."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Burger Barn",
+    "sellerName": "Nikhil Deshmukh",
+    "name": "Chicken Zinger Burger",
     "category": "Burgers",
     "foodType": "Non-Veg",
-    "description": "Two juicy grilled patties with melted cheddar, caramelized onions, lettuce, and house sauce.",
-    "price": { "small": 169, "medium": 249, "large": 329 },
+    "description": "Crunchy spicy chicken fillet with lettuce and creamy mayo.",
+    "price": {
+      "small": 179,
+      "medium": 275,
+      "large": 375
+    },
     "images": [
       "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800"
     ],
     "rating": [
-      { "username": "siddharth_j", "stars": 5, "review": "Best smash burger in town." }
+      {
+        "username": "ananya_m",
+        "stars": 4,
+        "review": "Perfect flavour balance."
+      },
+      {
+        "username": "divya_n",
+        "stars": 5,
+        "review": "Delicious and well seasoned."
+      }
     ]
   },
   {
-    "restaurantName": "Smash & Grill",
-    "sellerName": "Arjun Nair",
-    "name": "Crispy Aloo Tikki Burger",
+    "restaurantName": "Burger Barn",
+    "sellerName": "Nikhil Deshmukh",
+    "name": "Veg Cheese Burger",
     "category": "Burgers",
     "foodType": "Veg",
-    "description": "Spiced potato and pea patty with mint mayo, crisp lettuce, and sliced tomatoes in a toasted bun.",
-    "price": { "small": 99, "medium": 149, "large": 199 },
+    "description": "Crispy veg patty with cheese slice, tomato and special sauce.",
+    "price": {
+      "small": 119,
+      "medium": 185,
+      "large": 250
+    },
     "images": [
       "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800"
     ],
     "rating": [
-      { "username": "meera_t", "stars": 4, "review": "Crunchy and pocket-friendly." }
+      {
+        "username": "meera_n",
+        "stars": 5,
+        "review": "Good taste but slightly average packaging."
+      },
+      {
+        "username": "pooja_o",
+        "stars": 5,
+        "review": "Tastes homemade and fresh."
+      }
     ]
   },
   {
-    "restaurantName": "Wok & Roll",
-    "sellerName": "Lin Chen",
-    "name": "Veg Hakka Noodles",
+    "restaurantName": "Burger Barn",
+    "sellerName": "Nikhil Deshmukh",
+    "name": "Mushroom Swiss Burger",
+    "category": "Burgers",
+    "foodType": "Veg",
+    "description": "Grilled mushroom patty with melted cheese and garlic aioli.",
+    "price": {
+      "small": 189,
+      "medium": 295,
+      "large": 395
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800"
+    ],
+    "rating": [
+      {
+        "username": "ravi_o",
+        "stars": 5,
+        "review": "Quick delivery and great quality."
+      },
+      {
+        "username": "aditya_p",
+        "stars": 4,
+        "review": "Fresh ingredients, nicely packed."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Burger Barn",
+    "sellerName": "Nikhil Deshmukh",
+    "name": "Peri Peri Chicken Burger",
+    "category": "Burgers",
+    "foodType": "Non-Veg",
+    "description": "Juicy chicken patty glazed with peri-peri sauce and slaw.",
+    "price": {
+      "small": 199,
+      "medium": 310,
+      "large": 420
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800"
+    ],
+    "rating": [
+      {
+        "username": "nikhil_p",
+        "stars": 4,
+        "review": "Tasted great and arrived hot."
+      },
+      {
+        "username": "kavya_q",
+        "stars": 5,
+        "review": "Portion size was generous."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Dragon Wok",
+    "sellerName": "Wei Zhang",
+    "name": "Chicken Hakka Noodles",
     "category": "Chinese",
-    "foodType": "Veg",
-    "description": "Stir-fried noodles tossed with crunchy bell peppers, cabbage, carrots, and soy-garlic sauce.",
-    "price": { "small": 140, "medium": 220, "large": 310 },
+    "foodType": "Non-Veg",
+    "description": "Wok-tossed noodles with shredded chicken and crunchy veggies.",
+    "price": {
+      "small": 170,
+      "medium": 265,
+      "large": 355
+    },
     "images": [
       "https://images.unsplash.com/photo-1585032226651-759b368d7246?w=800"
     ],
     "rating": [
-      { "username": "kunal_b", "stars": 4, "review": "Not too oily and great wok flavor." }
+      {
+        "username": "sneha_q",
+        "stars": 5,
+        "review": "Value for money, will reorder."
+      },
+      {
+        "username": "yash_r",
+        "stars": 5,
+        "review": "Loved it, highly recommended."
+      }
     ]
   },
   {
-    "restaurantName": "Wok & Roll",
-    "sellerName": "Lin Chen",
-    "name": "Steamed Chicken Momos",
+    "restaurantName": "Dragon Wok",
+    "sellerName": "Wei Zhang",
+    "name": "Schezwan Veg Noodles",
     "category": "Chinese",
-    "foodType": "Non-Veg",
-    "description": "Delicate dumplings stuffed with minced chicken, ginger, and scallions, served with spicy red chutney.",
-    "price": { "small": 120, "medium": 190, "large": 280 },
+    "foodType": "Veg",
+    "description": "Spicy schezwan noodles stir-fried with cabbage and carrots.",
+    "price": {
+      "small": 150,
+      "medium": 230,
+      "large": 315
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1585032226651-759b368d7246?w=800"
+    ],
+    "rating": [
+      {
+        "username": "harsh_r",
+        "stars": 5,
+        "review": "Perfect flavour balance."
+      },
+      {
+        "username": "tara_s",
+        "stars": 4,
+        "review": "Delicious and well seasoned."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Dragon Wok",
+    "sellerName": "Wei Zhang",
+    "name": "Egg Noodles",
+    "category": "Chinese",
+    "foodType": "Egg",
+    "description": "Street-style noodles scrambled with egg and spring onions.",
+    "price": {
+      "small": 155,
+      "medium": 240,
+      "large": 325
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1585032226651-759b368d7246?w=800"
+    ],
+    "rating": [
+      {
+        "username": "amit_s",
+        "stars": 4,
+        "review": "Good taste but slightly average packaging."
+      },
+      {
+        "username": "rahul_t",
+        "stars": 5,
+        "review": "Tastes homemade and fresh."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Dragon Wok",
+    "sellerName": "Wei Zhang",
+    "name": "Singapore Noodles",
+    "category": "Chinese",
+    "foodType": "Veg",
+    "description": "Thin rice noodles with curry spice, peppers and beansprouts.",
+    "price": {
+      "small": 180,
+      "medium": 280,
+      "large": 380
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1585032226651-759b368d7246?w=800"
+    ],
+    "rating": [
+      {
+        "username": "aryan_t",
+        "stars": 5,
+        "review": "Quick delivery and great quality."
+      },
+      {
+        "username": "neha_u",
+        "stars": 5,
+        "review": "Fresh ingredients, nicely packed."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Dumpling House",
+    "sellerName": "Tenzin Dorjee",
+    "name": "Veg Steamed Momos",
+    "category": "Chinese",
+    "foodType": "Veg",
+    "description": "Cabbage, carrot and herb filling in thin steamed wrappers.",
+    "price": {
+      "small": 90,
+      "medium": 140,
+      "large": 190
+    },
     "images": [
       "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=800"
     ],
     "rating": [
-      { "username": "tanya_g", "stars": 5, "review": "Thin wrapper and super juicy filling." }
+      {
+        "username": "zain_u",
+        "stars": 5,
+        "review": "Tasted great and arrived hot."
+      },
+      {
+        "username": "ananya_v",
+        "stars": 4,
+        "review": "Portion size was generous."
+      }
     ]
   },
   {
-    "restaurantName": "Madras Cafe",
-    "sellerName": "Suresh Iyer",
-    "name": "Masala Dosa",
+    "restaurantName": "Dumpling House",
+    "sellerName": "Tenzin Dorjee",
+    "name": "Paneer Momos",
+    "category": "Chinese",
+    "foodType": "Veg",
+    "description": "Spiced paneer stuffed dumplings with fiery red chutney.",
+    "price": {
+      "small": 110,
+      "medium": 170,
+      "large": 230
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=800"
+    ],
+    "rating": [
+      {
+        "username": "kabir_v",
+        "stars": 4,
+        "review": "Value for money, will reorder."
+      },
+      {
+        "username": "meera_w",
+        "stars": 5,
+        "review": "Loved it, highly recommended."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Dumpling House",
+    "sellerName": "Tenzin Dorjee",
+    "name": "Fried Chicken Momos",
+    "category": "Chinese",
+    "foodType": "Non-Veg",
+    "description": "Golden crispy chicken momos with schezwan dip.",
+    "price": {
+      "small": 140,
+      "medium": 215,
+      "large": 295
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=800"
+    ],
+    "rating": [
+      {
+        "username": "rohit_w",
+        "stars": 5,
+        "review": "Perfect flavour balance."
+      },
+      {
+        "username": "ravi_x",
+        "stars": 5,
+        "review": "Delicious and well seasoned."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Dumpling House",
+    "sellerName": "Tenzin Dorjee",
+    "name": "Tandoori Momos",
+    "category": "Chinese",
+    "foodType": "Non-Veg",
+    "description": "Chicken momos marinated in tandoori masala and charred.",
+    "price": {
+      "small": 150,
+      "medium": 230,
+      "large": 315
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=800"
+    ],
+    "rating": [
+      {
+        "username": "siddharth_x",
+        "stars": 5,
+        "review": "Good taste but slightly average packaging."
+      },
+      {
+        "username": "nikhil_y",
+        "stars": 4,
+        "review": "Tastes homemade and fresh."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Dosa Corner",
+    "sellerName": "Venkat Rao",
+    "name": "Mysore Masala Dosa",
     "category": "South Indian",
     "foodType": "Veg",
-    "description": "Crispy golden rice crepe stuffed with spiced potato masala, served with sambar and coconut chutney.",
-    "price": { "small": 110, "medium": 160, "large": 210 },
+    "description": "Dosa smeared with red chutney and filled with potato masala.",
+    "price": {
+      "small": 130,
+      "medium": 200,
+      "large": 275
+    },
     "images": [
       "https://images.unsplash.com/photo-1630383249896-424e482df921?w=800"
     ],
     "rating": [
-      { "username": "ravi_n", "stars": 5, "review": "Crispy even after delivery." }
+      {
+        "username": "tanya_y",
+        "stars": 4,
+        "review": "Quick delivery and great quality."
+      },
+      {
+        "username": "sneha_z",
+        "stars": 5,
+        "review": "Fresh ingredients, nicely packed."
+      }
     ]
   },
   {
-    "restaurantName": "Madras Cafe",
-    "sellerName": "Suresh Iyer",
-    "name": "Ghee Roast Dosa",
+    "restaurantName": "Dosa Corner",
+    "sellerName": "Venkat Rao",
+    "name": "Cheese Dosa",
     "category": "South Indian",
     "foodType": "Veg",
-    "description": "Paper-thin dosa roasted with pure desi ghee, paired with three traditional chutneys.",
-    "price": { "small": 130, "medium": 180, "large": 230 },
+    "description": "Crisp dosa loaded with melted cheese.",
+    "price": {
+      "small": 140,
+      "medium": 215,
+      "large": 295
+    },
     "images": [
       "https://images.unsplash.com/photo-1630383249896-424e482df921?w=800"
     ],
     "rating": [
-      { "username": "divya_s", "stars": 5, "review": "Pure ghee aroma is unbeatable." }
+      {
+        "username": "isha_z",
+        "stars": 5,
+        "review": "Tasted great and arrived hot."
+      },
+      {
+        "username": "harsh_a",
+        "stars": 5,
+        "review": "Portion size was generous."
+      }
     ]
   },
   {
-    "restaurantName": "Pasta La Vista",
-    "sellerName": "Marco Rossi",
-    "name": "Penne Arrabbiata",
+    "restaurantName": "Dosa Corner",
+    "sellerName": "Venkat Rao",
+    "name": "Paneer Dosa",
+    "category": "South Indian",
+    "foodType": "Veg",
+    "description": "Dosa stuffed with spicy paneer bhurji filling.",
+    "price": {
+      "small": 150,
+      "medium": 230,
+      "large": 315
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1630383249896-424e482df921?w=800"
+    ],
+    "rating": [
+      {
+        "username": "varun_a",
+        "stars": 5,
+        "review": "Value for money, will reorder."
+      },
+      {
+        "username": "amit_b",
+        "stars": 4,
+        "review": "Loved it, highly recommended."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Dosa Corner",
+    "sellerName": "Venkat Rao",
+    "name": "Rava Dosa",
+    "category": "South Indian",
+    "foodType": "Veg",
+    "description": "Lacy, crunchy semolina dosa with onions and green chillies.",
+    "price": {
+      "small": 120,
+      "medium": 185,
+      "large": 250
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1630383249896-424e482df921?w=800"
+    ],
+    "rating": [
+      {
+        "username": "simran_b",
+        "stars": 4,
+        "review": "Perfect flavour balance."
+      },
+      {
+        "username": "aryan_c",
+        "stars": 5,
+        "review": "Delicious and well seasoned."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Pasta Pronto",
+    "sellerName": "Giulia Romano",
+    "name": "Pink Sauce Pasta",
     "category": "Italian",
     "foodType": "Veg",
-    "description": "Al dente penne tossed in a fiery garlic, chili flakes, and San Marzano tomato sauce.",
-    "price": { "small": 190, "medium": 290, "large": 410 },
+    "description": "Penne in a blend of creamy white and tangy tomato sauce.",
+    "price": {
+      "small": 210,
+      "medium": 325,
+      "large": 440
+    },
     "images": [
       "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=800"
     ],
     "rating": [
-      { "username": "isha_m", "stars": 4, "review": "Nice kick of spice and fresh herbs." }
+      {
+        "username": "nisha_c",
+        "stars": 5,
+        "review": "Good taste but slightly average packaging."
+      },
+      {
+        "username": "zain_d",
+        "stars": 5,
+        "review": "Tastes homemade and fresh."
+      }
     ]
   },
   {
-    "restaurantName": "Pasta La Vista",
-    "sellerName": "Marco Rossi",
-    "name": "Creamy Chicken Alfredo",
+    "restaurantName": "Pasta Pronto",
+    "sellerName": "Giulia Romano",
+    "name": "Baked Mac & Cheese",
     "category": "Italian",
-    "foodType": "Non-Veg",
-    "description": "Fettuccine coated in parmesan cream sauce with grilled chicken strips and cracked black pepper.",
-    "price": { "small": 240, "medium": 360, "large": 490 },
+    "foodType": "Veg",
+    "description": "Macaroni baked with a golden cheddar crust.",
+    "price": {
+      "small": 230,
+      "medium": 355,
+      "large": 485
+    },
     "images": [
       "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=800"
     ],
     "rating": [
-      { "username": "nikhil_c", "stars": 5, "review": "Super creamy and comforting." }
+      {
+        "username": "ria_d",
+        "stars": 5,
+        "review": "Quick delivery and great quality."
+      },
+      {
+        "username": "kabir_e",
+        "stars": 4,
+        "review": "Fresh ingredients, nicely packed."
+      }
     ]
   },
   {
-    "restaurantName": "Taco Fiesta",
-    "sellerName": "Carlos Mendez",
-    "name": "Crunchy Bean & Cheese Tacos",
+    "restaurantName": "Pasta Pronto",
+    "sellerName": "Giulia Romano",
+    "name": "Spaghetti Aglio e Olio",
+    "category": "Italian",
+    "foodType": "Veg",
+    "description": "Spaghetti with garlic, olive oil, chilli flakes and parsley.",
+    "price": {
+      "small": 200,
+      "medium": 310,
+      "large": 420
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=800"
+    ],
+    "rating": [
+      {
+        "username": "manav_e",
+        "stars": 4,
+        "review": "Tasted great and arrived hot."
+      },
+      {
+        "username": "rohit_f",
+        "stars": 5,
+        "review": "Portion size was generous."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Pasta Pronto",
+    "sellerName": "Giulia Romano",
+    "name": "Chicken Pesto Pasta",
+    "category": "Italian",
+    "foodType": "Non-Veg",
+    "description": "Fusilli with basil pesto, grilled chicken and parmesan.",
+    "price": {
+      "small": 260,
+      "medium": 405,
+      "large": 545
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=800"
+    ],
+    "rating": [
+      {
+        "username": "aarav_f",
+        "stars": 5,
+        "review": "Value for money, will reorder."
+      },
+      {
+        "username": "siddharth_g",
+        "stars": 5,
+        "review": "Loved it, highly recommended."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Taco Town",
+    "sellerName": "Diego Alvarez",
+    "name": "Veg Fiesta Tacos",
     "category": "Mexican",
     "foodType": "Veg",
-    "description": "Hard-shell corn tacos filled with seasoned pinto beans, salsa, sour cream, and shredded cheese.",
-    "price": { "small": 150, "medium": 250, "large": 360 },
+    "description": "Crispy shells with veggies, beans, salsa and cheese.",
+    "price": {
+      "small": 140,
+      "medium": 215,
+      "large": 295
+    },
     "images": [
       "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=800"
     ],
     "rating": [
-      { "username": "pooja_k", "stars": 4, "review": "Fresh salsa makes it stand out." }
+      {
+        "username": "priya_g",
+        "stars": 5,
+        "review": "Perfect flavour balance."
+      },
+      {
+        "username": "tanya_h",
+        "stars": 4,
+        "review": "Delicious and well seasoned."
+      }
     ]
   },
   {
-    "restaurantName": "Taco Fiesta",
-    "sellerName": "Carlos Mendez",
-    "name": "Chipotle Chicken Tacos",
+    "restaurantName": "Taco Town",
+    "sellerName": "Diego Alvarez",
+    "name": "Pulled Chicken Tacos",
     "category": "Mexican",
     "foodType": "Non-Veg",
-    "description": "Soft flour tortillas loaded with smoky chipotle chicken, pico de gallo, and guacamole.",
-    "price": { "small": 190, "medium": 310, "large": 440 },
+    "description": "Slow-cooked shredded chicken with pickled onions and lime crema.",
+    "price": {
+      "small": 190,
+      "medium": 295,
+      "large": 400
+    },
     "images": [
       "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=800"
     ],
     "rating": [
-      { "username": "varun_a", "stars": 5, "review": "Smoky, tangy, and very filling." }
+      {
+        "username": "dev_h",
+        "stars": 4,
+        "review": "Good taste but slightly average packaging."
+      },
+      {
+        "username": "isha_i",
+        "stars": 5,
+        "review": "Tastes homemade and fresh."
+      }
     ]
   },
   {
-    "restaurantName": "Green Bowl Co.",
+    "restaurantName": "Taco Town",
+    "sellerName": "Diego Alvarez",
+    "name": "Paneer Tikka Tacos",
+    "category": "Mexican",
+    "foodType": "Veg",
+    "description": "Indo-Mex tacos with tikka paneer and mint salsa.",
+    "price": {
+      "small": 170,
+      "medium": 265,
+      "large": 355
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=800"
+    ],
+    "rating": [
+      {
+        "username": "kunal_i",
+        "stars": 5,
+        "review": "Quick delivery and great quality."
+      },
+      {
+        "username": "varun_j",
+        "stars": 5,
+        "review": "Fresh ingredients, nicely packed."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Taco Town",
+    "sellerName": "Diego Alvarez",
+    "name": "Egg Breakfast Tacos",
+    "category": "Mexican",
+    "foodType": "Egg",
+    "description": "Soft tortillas with scrambled eggs, cheese and jalapenos.",
+    "price": {
+      "small": 150,
+      "medium": 230,
+      "large": 315
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=800"
+    ],
+    "rating": [
+      {
+        "username": "divya_j",
+        "stars": 5,
+        "review": "Tasted great and arrived hot."
+      },
+      {
+        "username": "simran_k",
+        "stars": 4,
+        "review": "Portion size was generous."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Fresh Greens",
     "sellerName": "Ritu Verma",
-    "name": "Mediterranean Quinoa Salad",
+    "name": "Greek Salad",
     "category": "Healthy",
     "foodType": "Veg",
-    "description": "Protein-rich quinoa tossed with cucumbers, cherry tomatoes, olives, feta, and lemon-herb dressing.",
-    "price": { "small": 180, "medium": 270, "large": 360 },
+    "description": "Cucumber, tomato, olives and feta with oregano dressing.",
+    "price": {
+      "small": 170,
+      "medium": 265,
+      "large": 355
+    },
     "images": [
       "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800"
     ],
     "rating": [
-      { "username": "sneha_p", "stars": 5, "review": "Crisp veggies and zesty dressing." }
+      {
+        "username": "pooja_k",
+        "stars": 4,
+        "review": "Value for money, will reorder."
+      },
+      {
+        "username": "nisha_l",
+        "stars": 5,
+        "review": "Loved it, highly recommended."
+      }
     ]
   },
   {
-    "restaurantName": "Green Bowl Co.",
+    "restaurantName": "Fresh Greens",
     "sellerName": "Ritu Verma",
-    "name": "Grilled Chicken Caesar Salad",
+    "name": "Chickpea Power Salad",
+    "category": "Healthy",
+    "foodType": "Veg",
+    "description": "Boiled chickpeas, peppers, herbs and lemon-tahini dressing.",
+    "price": {
+      "small": 160,
+      "medium": 250,
+      "large": 335
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800"
+    ],
+    "rating": [
+      {
+        "username": "aditya_l",
+        "stars": 5,
+        "review": "Perfect flavour balance."
+      },
+      {
+        "username": "ria_m",
+        "stars": 5,
+        "review": "Delicious and well seasoned."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Fresh Greens",
+    "sellerName": "Ritu Verma",
+    "name": "Chicken Avocado Salad",
     "category": "Healthy",
     "foodType": "Non-Veg",
-    "description": "Romaine lettuce, herb-grilled chicken, parmesan shavings, and garlic croutons with Caesar dressing.",
-    "price": { "small": 210, "medium": 310, "large": 420 },
+    "description": "Grilled chicken, ripe avocado and mixed greens.",
+    "price": {
+      "small": 250,
+      "medium": 390,
+      "large": 525
+    },
     "images": [
       "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800"
     ],
     "rating": [
-      { "username": "aditya_r", "stars": 4, "review": "Great post-workout meal." }
+      {
+        "username": "kavya_m",
+        "stars": 5,
+        "review": "Good taste but slightly average packaging."
+      },
+      {
+        "username": "manav_n",
+        "stars": 4,
+        "review": "Tastes homemade and fresh."
+      }
     ]
   },
   {
-    "restaurantName": "Sweet Cravings Bakery",
-    "sellerName": "Anjali Kapoor",
-    "name": "Belgian Chocolate Truffle Cake",
+    "restaurantName": "Fresh Greens",
+    "sellerName": "Ritu Verma",
+    "name": "Sprouts Detox Salad",
+    "category": "Healthy",
+    "foodType": "Veg",
+    "description": "Mixed sprouts, pomegranate, mint and chaat masala.",
+    "price": {
+      "small": 140,
+      "medium": 215,
+      "large": 295
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800"
+    ],
+    "rating": [
+      {
+        "username": "yash_n",
+        "stars": 4,
+        "review": "Quick delivery and great quality."
+      },
+      {
+        "username": "aarav_o",
+        "stars": 5,
+        "review": "Fresh ingredients, nicely packed."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Cake Studio",
+    "sellerName": "Pooja Menon",
+    "name": "Red Velvet Cake",
     "category": "Desserts",
     "foodType": "Veg",
-    "description": "Moist dark chocolate sponge layered with silky Belgian chocolate ganache.",
-    "price": { "small": 160, "medium": 480, "large": 890 },
+    "description": "Velvety red sponge with cream cheese frosting.",
+    "price": {
+      "small": 150,
+      "medium": 230,
+      "large": 315
+    },
     "images": [
       "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=800"
     ],
     "rating": [
-      { "username": "simran_k", "stars": 5, "review": "Decadent and not overly sweet." }
+      {
+        "username": "tara_o",
+        "stars": 5,
+        "review": "Tasted great and arrived hot."
+      },
+      {
+        "username": "priya_p",
+        "stars": 5,
+        "review": "Portion size was generous."
+      }
     ]
   },
   {
-    "restaurantName": "Sweet Cravings Bakery",
-    "sellerName": "Anjali Kapoor",
-    "name": "Salted Caramel Sundae",
+    "restaurantName": "Cake Studio",
+    "sellerName": "Pooja Menon",
+    "name": "Black Forest Cake",
     "category": "Desserts",
     "foodType": "Veg",
-    "description": "Vanilla bean ice cream drizzled with warm salted caramel sauce and roasted almonds.",
-    "price": { "small": 130, "medium": 200, "large": 280 },
+    "description": "Chocolate sponge, whipped cream and cherries.",
+    "price": {
+      "small": 140,
+      "medium": 215,
+      "large": 295
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=800"
+    ],
+    "rating": [
+      {
+        "username": "rahul_p",
+        "stars": 5,
+        "review": "Value for money, will reorder."
+      },
+      {
+        "username": "dev_q",
+        "stars": 4,
+        "review": "Loved it, highly recommended."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Cake Studio",
+    "sellerName": "Pooja Menon",
+    "name": "Pineapple Cake",
+    "category": "Desserts",
+    "foodType": "Veg",
+    "description": "Light vanilla sponge with fresh cream and pineapple chunks.",
+    "price": {
+      "small": 130,
+      "medium": 200,
+      "large": 275
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=800"
+    ],
+    "rating": [
+      {
+        "username": "neha_q",
+        "stars": 4,
+        "review": "Perfect flavour balance."
+      },
+      {
+        "username": "kunal_r",
+        "stars": 5,
+        "review": "Delicious and well seasoned."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Cake Studio",
+    "sellerName": "Pooja Menon",
+    "name": "Butterscotch Crunch Cake",
+    "category": "Desserts",
+    "foodType": "Veg",
+    "description": "Butterscotch cream with crunchy praline on soft sponge.",
+    "price": {
+      "small": 145,
+      "medium": 225,
+      "large": 305
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=800"
+    ],
+    "rating": [
+      {
+        "username": "ananya_r",
+        "stars": 5,
+        "review": "Good taste but slightly average packaging."
+      },
+      {
+        "username": "divya_s",
+        "stars": 5,
+        "review": "Tastes homemade and fresh."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Scoops & Swirls",
+    "sellerName": "Aman Chopra",
+    "name": "Brownie Sundae",
+    "category": "Desserts",
+    "foodType": "Veg",
+    "description": "Warm brownie with vanilla ice cream and chocolate sauce.",
+    "price": {
+      "small": 160,
+      "medium": 250,
+      "large": 335
+    },
     "images": [
       "https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=800"
     ],
     "rating": [
-      { "username": "harsh_v", "stars": 5, "review": "Perfect sweet-and-salty combo." }
+      {
+        "username": "meera_s",
+        "stars": 5,
+        "review": "Quick delivery and great quality."
+      },
+      {
+        "username": "pooja_t",
+        "stars": 4,
+        "review": "Fresh ingredients, nicely packed."
+      }
     ]
   },
   {
-    "restaurantName": "Brew & Bean",
+    "restaurantName": "Scoops & Swirls",
+    "sellerName": "Aman Chopra",
+    "name": "Strawberry Sundae",
+    "category": "Desserts",
+    "foodType": "Veg",
+    "description": "Strawberry ice cream with fruit compote and whipped cream.",
+    "price": {
+      "small": 140,
+      "medium": 215,
+      "large": 295
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=800"
+    ],
+    "rating": [
+      {
+        "username": "ravi_t",
+        "stars": 4,
+        "review": "Tasted great and arrived hot."
+      },
+      {
+        "username": "aditya_u",
+        "stars": 5,
+        "review": "Portion size was generous."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Scoops & Swirls",
+    "sellerName": "Aman Chopra",
+    "name": "Mango Sundae",
+    "category": "Desserts",
+    "foodType": "Veg",
+    "description": "Alphonso mango ice cream with diced mango and nuts.",
+    "price": {
+      "small": 150,
+      "medium": 230,
+      "large": 315
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=800"
+    ],
+    "rating": [
+      {
+        "username": "nikhil_u",
+        "stars": 5,
+        "review": "Value for money, will reorder."
+      },
+      {
+        "username": "kavya_v",
+        "stars": 5,
+        "review": "Loved it, highly recommended."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Scoops & Swirls",
+    "sellerName": "Aman Chopra",
+    "name": "Chocolate Fudge Sundae",
+    "category": "Desserts",
+    "foodType": "Veg",
+    "description": "Chocolate ice cream with hot fudge and crushed cookies.",
+    "price": {
+      "small": 155,
+      "medium": 240,
+      "large": 325
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=800"
+    ],
+    "rating": [
+      {
+        "username": "sneha_v",
+        "stars": 5,
+        "review": "Perfect flavour balance."
+      },
+      {
+        "username": "yash_w",
+        "stars": 4,
+        "review": "Delicious and well seasoned."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Cafe Mocha",
     "sellerName": "Rohan Malhotra",
-    "name": "Iced Hazelnut Latte",
+    "name": "Classic Cold Coffee",
     "category": "Beverages",
     "foodType": "Veg",
-    "description": "Double-shot espresso poured over chilled milk, ice, and roasted hazelnut syrup.",
-    "price": { "small": 140, "medium": 190, "large": 240 },
+    "description": "Creamy blended cold coffee topped with chocolate drizzle.",
+    "price": {
+      "small": 130,
+      "medium": 200,
+      "large": 275
+    },
     "images": [
       "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=800"
     ],
     "rating": [
-      { "username": "kavya_m", "stars": 5, "review": "Smooth coffee with strong hazelnut notes." }
+      {
+        "username": "harsh_w",
+        "stars": 4,
+        "review": "Good taste but slightly average packaging."
+      },
+      {
+        "username": "tara_x",
+        "stars": 5,
+        "review": "Tastes homemade and fresh."
+      }
     ]
   },
   {
-    "restaurantName": "Brew & Bean",
+    "restaurantName": "Cafe Mocha",
     "sellerName": "Rohan Malhotra",
-    "name": "Berry Blast Smoothie",
+    "name": "Caramel Macchiato",
     "category": "Beverages",
     "foodType": "Veg",
-    "description": "Thick blend of strawberries, blueberries, Greek yogurt, and a touch of organic honey.",
-    "price": { "small": 160, "medium": 220, "large": 290 },
+    "description": "Espresso, steamed milk and buttery caramel.",
+    "price": {
+      "small": 160,
+      "medium": 250,
+      "large": 335
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=800"
+    ],
+    "rating": [
+      {
+        "username": "amit_x",
+        "stars": 5,
+        "review": "Quick delivery and great quality."
+      },
+      {
+        "username": "rahul_y",
+        "stars": 5,
+        "review": "Fresh ingredients, nicely packed."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Cafe Mocha",
+    "sellerName": "Rohan Malhotra",
+    "name": "Vanilla Iced Latte",
+    "category": "Beverages",
+    "foodType": "Veg",
+    "description": "Chilled espresso latte with vanilla syrup.",
+    "price": {
+      "small": 150,
+      "medium": 230,
+      "large": 315
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=800"
+    ],
+    "rating": [
+      {
+        "username": "aryan_y",
+        "stars": 5,
+        "review": "Tasted great and arrived hot."
+      },
+      {
+        "username": "neha_z",
+        "stars": 4,
+        "review": "Portion size was generous."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Cafe Mocha",
+    "sellerName": "Rohan Malhotra",
+    "name": "Mocha Frappe",
+    "category": "Beverages",
+    "foodType": "Veg",
+    "description": "Blended coffee, chocolate and ice topped with cream.",
+    "price": {
+      "small": 170,
+      "medium": 265,
+      "large": 355
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=800"
+    ],
+    "rating": [
+      {
+        "username": "zain_z",
+        "stars": 4,
+        "review": "Value for money, will reorder."
+      },
+      {
+        "username": "ananya_a",
+        "stars": 5,
+        "review": "Loved it, highly recommended."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Juice Junction",
+    "sellerName": "Sunita Patil",
+    "name": "Mango Smoothie",
+    "category": "Beverages",
+    "foodType": "Veg",
+    "description": "Thick blend of ripe mango and chilled yogurt.",
+    "price": {
+      "small": 120,
+      "medium": 185,
+      "large": 250
+    },
     "images": [
       "https://images.unsplash.com/photo-1553530666-ba11a7da3888?w=800"
     ],
     "rating": [
-      { "username": "nisha_b", "stars": 4, "review": "Refreshing and naturally sweet." }
+      {
+        "username": "kabir_a",
+        "stars": 5,
+        "review": "Perfect flavour balance."
+      },
+      {
+        "username": "meera_b",
+        "stars": 5,
+        "review": "Delicious and well seasoned."
+      }
     ]
   },
   {
-    "restaurantName": "The Sandwich Club",
+    "restaurantName": "Juice Junction",
+    "sellerName": "Sunita Patil",
+    "name": "Banana Oats Smoothie",
+    "category": "Beverages",
+    "foodType": "Veg",
+    "description": "Banana, rolled oats, milk and honey blended smooth.",
+    "price": {
+      "small": 130,
+      "medium": 200,
+      "large": 275
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1553530666-ba11a7da3888?w=800"
+    ],
+    "rating": [
+      {
+        "username": "rohit_b",
+        "stars": 5,
+        "review": "Good taste but slightly average packaging."
+      },
+      {
+        "username": "ravi_c",
+        "stars": 4,
+        "review": "Tastes homemade and fresh."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Juice Junction",
+    "sellerName": "Sunita Patil",
+    "name": "Green Detox Smoothie",
+    "category": "Beverages",
+    "foodType": "Veg",
+    "description": "Spinach, apple, cucumber and ginger blend.",
+    "price": {
+      "small": 140,
+      "medium": 215,
+      "large": 295
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1553530666-ba11a7da3888?w=800"
+    ],
+    "rating": [
+      {
+        "username": "siddharth_c",
+        "stars": 4,
+        "review": "Quick delivery and great quality."
+      },
+      {
+        "username": "nikhil_d",
+        "stars": 5,
+        "review": "Fresh ingredients, nicely packed."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Juice Junction",
+    "sellerName": "Sunita Patil",
+    "name": "Strawberry Banana Smoothie",
+    "category": "Beverages",
+    "foodType": "Veg",
+    "description": "Fresh strawberries and banana with yogurt.",
+    "price": {
+      "small": 135,
+      "medium": 210,
+      "large": 285
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1553530666-ba11a7da3888?w=800"
+    ],
+    "rating": [
+      {
+        "username": "tanya_d",
+        "stars": 5,
+        "review": "Tasted great and arrived hot."
+      },
+      {
+        "username": "sneha_e",
+        "stars": 5,
+        "review": "Portion size was generous."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Toast Town",
     "sellerName": "Deepak Joshi",
-    "name": "Bombay Masala Grilled Sandwich",
+    "name": "Cheese Chilli Sandwich",
     "category": "Fast Food",
     "foodType": "Veg",
-    "description": "Triple-decker grilled sandwich stuffed with spiced potatoes, beetroot, cucumber, and green chutney.",
-    "price": { "small": 110, "medium": 160, "large": 220 },
+    "description": "Grilled sandwich with green chilli and gooey cheese.",
+    "price": {
+      "small": 100,
+      "medium": 155,
+      "large": 210
+    },
     "images": [
       "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=800"
     ],
     "rating": [
-      { "username": "amit_s", "stars": 5, "review": "Authentic Mumbai street style." }
+      {
+        "username": "isha_e",
+        "stars": 5,
+        "review": "Value for money, will reorder."
+      },
+      {
+        "username": "harsh_f",
+        "stars": 4,
+        "review": "Loved it, highly recommended."
+      }
     ]
   },
   {
-    "restaurantName": "The Sandwich Club",
+    "restaurantName": "Toast Town",
     "sellerName": "Deepak Joshi",
-    "name": "Peri Peri Loaded Fries",
+    "name": "Chicken Club Sandwich",
+    "category": "Fast Food",
+    "foodType": "Non-Veg",
+    "description": "Triple-layer toast with chicken, egg-free mayo and veggies.",
+    "price": {
+      "small": 180,
+      "medium": 280,
+      "large": 380
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=800"
+    ],
+    "rating": [
+      {
+        "username": "varun_f",
+        "stars": 4,
+        "review": "Perfect flavour balance."
+      },
+      {
+        "username": "amit_g",
+        "stars": 5,
+        "review": "Delicious and well seasoned."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Toast Town",
+    "sellerName": "Deepak Joshi",
+    "name": "Sweet Corn Sandwich",
     "category": "Fast Food",
     "foodType": "Veg",
-    "description": "Golden crispy French fries dusted with peri-peri spice and drizzled with liquid cheddar.",
-    "price": { "small": 110, "medium": 170, "large": 230 },
+    "description": "Creamy corn and capsicum filling in toasted bread.",
+    "price": {
+      "small": 110,
+      "medium": 170,
+      "large": 230
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=800"
+    ],
+    "rating": [
+      {
+        "username": "simran_g",
+        "stars": 5,
+        "review": "Good taste but slightly average packaging."
+      },
+      {
+        "username": "aryan_h",
+        "stars": 5,
+        "review": "Tastes homemade and fresh."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Toast Town",
+    "sellerName": "Deepak Joshi",
+    "name": "Paneer Grilled Sandwich",
+    "category": "Fast Food",
+    "foodType": "Veg",
+    "description": "Spiced paneer and onion grilled till crisp.",
+    "price": {
+      "small": 125,
+      "medium": 195,
+      "large": 260
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=800"
+    ],
+    "rating": [
+      {
+        "username": "nisha_h",
+        "stars": 5,
+        "review": "Quick delivery and great quality."
+      },
+      {
+        "username": "zain_i",
+        "stars": 4,
+        "review": "Fresh ingredients, nicely packed."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Fry Factory",
+    "sellerName": "Yash Agarwal",
+    "name": "Classic Salted Fries",
+    "category": "Fast Food",
+    "foodType": "Veg",
+    "description": "Crispy golden fries with sea salt.",
+    "price": {
+      "small": 90,
+      "medium": 140,
+      "large": 190
+    },
     "images": [
       "https://images.unsplash.com/photo-1576107232684-1279f390859f?w=800"
     ],
     "rating": [
-      { "username": "yash_g", "stars": 4, "review": "Spicy, cheesy, and addictive." }
+      {
+        "username": "ria_i",
+        "stars": 4,
+        "review": "Tasted great and arrived hot."
+      },
+      {
+        "username": "kabir_j",
+        "stars": 5,
+        "review": "Portion size was generous."
+      }
     ]
   },
   {
-    "restaurantName": "Tokyo Drift Sushi",
-    "sellerName": "Kenji Sato",
-    "name": "California Sushi Roll",
-    "category": "Japanese",
+    "restaurantName": "Fry Factory",
+    "sellerName": "Yash Agarwal",
+    "name": "Cheesy Fries",
+    "category": "Fast Food",
+    "foodType": "Veg",
+    "description": "Fries smothered in hot cheese sauce.",
+    "price": {
+      "small": 120,
+      "medium": 185,
+      "large": 250
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1576107232684-1279f390859f?w=800"
+    ],
+    "rating": [
+      {
+        "username": "manav_j",
+        "stars": 5,
+        "review": "Value for money, will reorder."
+      },
+      {
+        "username": "rohit_k",
+        "stars": 5,
+        "review": "Loved it, highly recommended."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Fry Factory",
+    "sellerName": "Yash Agarwal",
+    "name": "Masala Fries",
+    "category": "Fast Food",
+    "foodType": "Veg",
+    "description": "Fries tossed in tangy Indian chaat masala.",
+    "price": {
+      "small": 100,
+      "medium": 155,
+      "large": 210
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1576107232684-1279f390859f?w=800"
+    ],
+    "rating": [
+      {
+        "username": "aarav_k",
+        "stars": 5,
+        "review": "Perfect flavour balance."
+      },
+      {
+        "username": "siddharth_l",
+        "stars": 4,
+        "review": "Delicious and well seasoned."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Fry Factory",
+    "sellerName": "Yash Agarwal",
+    "name": "Peri Peri Chicken Fries",
+    "category": "Fast Food",
     "foodType": "Non-Veg",
-    "description": "Sushi rice rolled with crab stick, creamy avocado, and cucumber, served with wasabi and soy sauce.",
-    "price": { "small": 280, "medium": 460, "large": 680 },
+    "description": "Fries topped with peri-peri chicken bites and mayo.",
+    "price": {
+      "small": 170,
+      "medium": 265,
+      "large": 355
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1576107232684-1279f390859f?w=800"
+    ],
+    "rating": [
+      {
+        "username": "priya_l",
+        "stars": 4,
+        "review": "Good taste but slightly average packaging."
+      },
+      {
+        "username": "tanya_m",
+        "stars": 5,
+        "review": "Tastes homemade and fresh."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Sakura Sushi",
+    "sellerName": "Hiro Tanaka",
+    "name": "Veg Sushi Roll",
+    "category": "Japanese",
+    "foodType": "Veg",
+    "description": "Rice rolls with cucumber, carrot, avocado and nori.",
+    "price": {
+      "small": 250,
+      "medium": 390,
+      "large": 525
+    },
     "images": [
       "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=800"
     ],
     "rating": [
-      { "username": "ria_d", "stars": 5, "review": "Super fresh ingredients and neat rolls." }
+      {
+        "username": "dev_m",
+        "stars": 5,
+        "review": "Quick delivery and great quality."
+      },
+      {
+        "username": "isha_n",
+        "stars": 5,
+        "review": "Fresh ingredients, nicely packed."
+      }
     ]
   },
   {
-    "restaurantName": "Tokyo Drift Sushi",
-    "sellerName": "Kenji Sato",
-    "name": "Spicy Miso Ramen",
+    "restaurantName": "Sakura Sushi",
+    "sellerName": "Hiro Tanaka",
+    "name": "Spicy Tuna Roll",
     "category": "Japanese",
     "foodType": "Non-Veg",
-    "description": "Rich miso broth with springy ramen noodles, soft-boiled egg, nori, sweet corn, and chili oil.",
-    "price": { "small": 290, "medium": 420, "large": 560 },
+    "description": "Tuna with spicy mayo and sesame seeds.",
+    "price": {
+      "small": 330,
+      "medium": 510,
+      "large": 695
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=800"
+    ],
+    "rating": [
+      {
+        "username": "kunal_n",
+        "stars": 5,
+        "review": "Tasted great and arrived hot."
+      },
+      {
+        "username": "varun_o",
+        "stars": 4,
+        "review": "Portion size was generous."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Sakura Sushi",
+    "sellerName": "Hiro Tanaka",
+    "name": "Dragon Roll",
+    "category": "Japanese",
+    "foodType": "Non-Veg",
+    "description": "Prawn tempura roll topped with avocado slices and eel sauce.",
+    "price": {
+      "small": 360,
+      "medium": 560,
+      "large": 755
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=800"
+    ],
+    "rating": [
+      {
+        "username": "divya_o",
+        "stars": 4,
+        "review": "Value for money, will reorder."
+      },
+      {
+        "username": "simran_p",
+        "stars": 5,
+        "review": "Loved it, highly recommended."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Sakura Sushi",
+    "sellerName": "Hiro Tanaka",
+    "name": "Avocado Maki",
+    "category": "Japanese",
+    "foodType": "Veg",
+    "description": "Simple maki rolls filled with creamy avocado.",
+    "price": {
+      "small": 230,
+      "medium": 355,
+      "large": 485
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=800"
+    ],
+    "rating": [
+      {
+        "username": "pooja_p",
+        "stars": 5,
+        "review": "Perfect flavour balance."
+      },
+      {
+        "username": "nisha_q",
+        "stars": 5,
+        "review": "Delicious and well seasoned."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Ramen Republic",
+    "sellerName": "Kenji Sato",
+    "name": "Shoyu Ramen",
+    "category": "Japanese",
+    "foodType": "Non-Veg",
+    "description": "Soy-based chicken broth, noodles, egg and spring onion.",
+    "price": {
+      "small": 270,
+      "medium": 420,
+      "large": 565
+    },
     "images": [
       "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=800"
     ],
     "rating": [
-      { "username": "aryan_t", "stars": 5, "review": "Deep umami flavor in the broth." }
+      {
+        "username": "aditya_q",
+        "stars": 5,
+        "review": "Good taste but slightly average packaging."
+      },
+      {
+        "username": "ria_r",
+        "stars": 4,
+        "review": "Tastes homemade and fresh."
+      }
     ]
   },
   {
-    "restaurantName": "Morning Stack Diner",
+    "restaurantName": "Ramen Republic",
+    "sellerName": "Kenji Sato",
+    "name": "Veg Miso Ramen",
+    "category": "Japanese",
+    "foodType": "Veg",
+    "description": "Miso broth with mushrooms, corn, tofu and noodles.",
+    "price": {
+      "small": 240,
+      "medium": 370,
+      "large": 505
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=800"
+    ],
+    "rating": [
+      {
+        "username": "kavya_r",
+        "stars": 4,
+        "review": "Quick delivery and great quality."
+      },
+      {
+        "username": "manav_s",
+        "stars": 5,
+        "review": "Fresh ingredients, nicely packed."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Ramen Republic",
+    "sellerName": "Kenji Sato",
+    "name": "Tonkotsu Style Ramen",
+    "category": "Japanese",
+    "foodType": "Non-Veg",
+    "description": "Rich, creamy pork-style broth with chashu slices.",
+    "price": {
+      "small": 320,
+      "medium": 495,
+      "large": 670
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=800"
+    ],
+    "rating": [
+      {
+        "username": "yash_s",
+        "stars": 5,
+        "review": "Tasted great and arrived hot."
+      },
+      {
+        "username": "aarav_t",
+        "stars": 5,
+        "review": "Portion size was generous."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Ramen Republic",
+    "sellerName": "Kenji Sato",
+    "name": "Chicken Katsu Ramen",
+    "category": "Japanese",
+    "foodType": "Non-Veg",
+    "description": "Ramen topped with crispy chicken katsu and nori.",
+    "price": {
+      "small": 310,
+      "medium": 480,
+      "large": 650
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=800"
+    ],
+    "rating": [
+      {
+        "username": "tara_t",
+        "stars": 5,
+        "review": "Value for money, will reorder."
+      },
+      {
+        "username": "priya_u",
+        "stars": 4,
+        "review": "Loved it, highly recommended."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Pancake Parlour",
     "sellerName": "Sarah Thomas",
-    "name": "Blueberry Buttermilk Pancakes",
+    "name": "Chocolate Chip Pancakes",
     "category": "Breakfast",
     "foodType": "Egg",
-    "description": "Fluffy buttermilk pancakes studded with fresh blueberries and served with warm maple syrup.",
-    "price": { "small": 170, "medium": 250, "large": 340 },
+    "description": "Fluffy pancakes with chocolate chips and syrup.",
+    "price": {
+      "small": 170,
+      "medium": 265,
+      "large": 355
+    },
     "images": [
       "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=800"
     ],
     "rating": [
-      { "username": "tara_n", "stars": 5, "review": "Soft, airy, and delicious." }
+      {
+        "username": "rahul_u",
+        "stars": 4,
+        "review": "Perfect flavour balance."
+      },
+      {
+        "username": "dev_v",
+        "stars": 5,
+        "review": "Delicious and well seasoned."
+      }
     ]
   },
   {
-    "restaurantName": "Morning Stack Diner",
+    "restaurantName": "Pancake Parlour",
     "sellerName": "Sarah Thomas",
-    "name": "Belgian Nutella Waffle",
+    "name": "Banana Honey Pancakes",
+    "category": "Breakfast",
+    "foodType": "Egg",
+    "description": "Pancakes topped with sliced banana and golden honey.",
+    "price": {
+      "small": 160,
+      "medium": 250,
+      "large": 335
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=800"
+    ],
+    "rating": [
+      {
+        "username": "neha_v",
+        "stars": 5,
+        "review": "Good taste but slightly average packaging."
+      },
+      {
+        "username": "kunal_w",
+        "stars": 5,
+        "review": "Tastes homemade and fresh."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Pancake Parlour",
+    "sellerName": "Sarah Thomas",
+    "name": "Strawberry Cream Waffle",
     "category": "Breakfast",
     "foodType": "Veg",
-    "description": "Crisp golden Belgian waffle generously spread with Nutella and topped with roasted hazelnuts.",
-    "price": { "small": 150, "medium": 220, "large": 300 },
+    "description": "Crisp waffle with fresh strawberries and whipped cream.",
+    "price": {
+      "small": 180,
+      "medium": 280,
+      "large": 380
+    },
     "images": [
       "https://images.unsplash.com/photo-1562376552-0d160a2f238d?w=800"
     ],
     "rating": [
-      { "username": "manav_s", "stars": 4, "review": "Crispy outside and soft inside." }
+      {
+        "username": "ananya_w",
+        "stars": 5,
+        "review": "Quick delivery and great quality."
+      },
+      {
+        "username": "divya_x",
+        "stars": 4,
+        "review": "Fresh ingredients, nicely packed."
+      }
     ]
   },
   {
-    "restaurantName": "Crisp & Cluck",
+    "restaurantName": "Pancake Parlour",
+    "sellerName": "Sarah Thomas",
+    "name": "Classic Maple Waffle",
+    "category": "Breakfast",
+    "foodType": "Veg",
+    "description": "Golden waffle with butter and warm maple syrup.",
+    "price": {
+      "small": 140,
+      "medium": 215,
+      "large": 295
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1562376552-0d160a2f238d?w=800"
+    ],
+    "rating": [
+      {
+        "username": "meera_x",
+        "stars": 4,
+        "review": "Tasted great and arrived hot."
+      },
+      {
+        "username": "pooja_y",
+        "stars": 5,
+        "review": "Portion size was generous."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Wing Street",
     "sellerName": "Sameer Ali",
-    "name": "Southern Fried Chicken Bucket",
+    "name": "Hot Buffalo Wings",
     "category": "Fast Food",
     "foodType": "Non-Veg",
-    "description": "Crunchy, buttermilk-marinated fried chicken pieces seasoned with 11 secret herbs and spices.",
-    "price": { "small": 240, "medium": 450, "large": 790 },
+    "description": "Crispy wings tossed in tangy buffalo sauce.",
+    "price": {
+      "small": 200,
+      "medium": 310,
+      "large": 420
+    },
     "images": [
       "https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?w=800"
     ],
     "rating": [
-      { "username": "zain_m", "stars": 5, "review": "Extra crunchy coating and juicy meat." }
+      {
+        "username": "ravi_y",
+        "stars": 5,
+        "review": "Value for money, will reorder."
+      },
+      {
+        "username": "aditya_z",
+        "stars": 5,
+        "review": "Loved it, highly recommended."
+      }
     ]
   },
   {
-    "restaurantName": "Smoke & Ember",
-    "sellerName": "Kabir Singh",
-    "name": "BBQ Glazed Grilled Ribs",
-    "category": "BBQ",
+    "restaurantName": "Wing Street",
+    "sellerName": "Sameer Ali",
+    "name": "Crispy Chicken Strips",
+    "category": "Fast Food",
     "foodType": "Non-Veg",
-    "description": "Slow-smoked tender ribs brushed with hickory barbecue glaze and served with coleslaw.",
-    "price": { "small": 350, "medium": 580, "large": 850 },
+    "description": "Buttermilk-marinated strips with dipping sauce.",
+    "price": {
+      "small": 190,
+      "medium": 295,
+      "large": 400
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?w=800"
+    ],
+    "rating": [
+      {
+        "username": "nikhil_z",
+        "stars": 5,
+        "review": "Perfect flavour balance."
+      },
+      {
+        "username": "kavya_a",
+        "stars": 4,
+        "review": "Delicious and well seasoned."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Wing Street",
+    "sellerName": "Sameer Ali",
+    "name": "Chicken Popcorn",
+    "category": "Fast Food",
+    "foodType": "Non-Veg",
+    "description": "Bite-sized crunchy chicken nuggets with spice dust.",
+    "price": {
+      "small": 150,
+      "medium": 230,
+      "large": 315
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?w=800"
+    ],
+    "rating": [
+      {
+        "username": "sneha_a",
+        "stars": 4,
+        "review": "Good taste but slightly average packaging."
+      },
+      {
+        "username": "yash_b",
+        "stars": 5,
+        "review": "Tastes homemade and fresh."
+      }
+    ]
+  },
+  {
+    "restaurantName": "Wing Street",
+    "sellerName": "Sameer Ali",
+    "name": "Smokehouse BBQ Ribs",
+    "category": "Fast Food",
+    "foodType": "Non-Veg",
+    "description": "Slow-cooked ribs coated in sticky BBQ glaze.",
+    "price": {
+      "small": 380,
+      "medium": 590,
+      "large": 800
+    },
     "images": [
       "https://images.unsplash.com/photo-1544025162-d76694265947?w=800"
     ],
     "rating": [
-      { "username": "rahul_b", "stars": 5, "review": "Fall-off-the-bone tender." }
+      {
+        "username": "harsh_b",
+        "stars": 5,
+        "review": "Quick delivery and great quality."
+      },
+      {
+        "username": "tara_c",
+        "stars": 5,
+        "review": "Fresh ingredients, nicely packed."
+      }
     ]
   }
 ]

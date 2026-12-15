@@ -39,7 +39,7 @@ const AdminLoginPage = () => {
   };
 
   return (
-    <div className="admin-auth-background relative isolate flex h-full min-h-0 items-center justify-center overflow-hidden px-4 py-3 selection:bg-tomato selection:text-white">
+    <div className="admin-auth-background relative isolate flex min-h-full items-center justify-center px-3 py-6 selection:bg-tomato selection:text-white sm:px-4 sm:py-8">
   
       <div className="fixed top-1/4 left-1/2 -translate-x-1/2 w-96 h-96 bg-tomato/10 rounded-full blur-[120px] pointer-events-none" />
 

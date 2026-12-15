@@ -31,80 +31,120 @@ const CartRow = ({ item }) => {
     saveItems(updatedItems);
   };
 
+  const removeItem = () =>
+    saveItems(
+      cartItems.filter(
+        (cartItem) =>
+          cartItem._id !== item._id || cartItem.size !== item.size
+      )
+    );
+
   return (
-    <tr className="border-b border-flour/10">
-      <td className="py-4 px-6 text-flour flex items-center gap-3">
-        {item.image && (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img
-            src={item.image}
-            alt={item.name}
-            className="h-10 w-10 rounded-ticket object-cover"
-          />
-        )}
-        {item.name}
-      </td>
-      <td className="py-4 px-6 text-flour-dim text-sm">{item.size}</td>
-      <td className="py-4 px-6">
-        <div className="flex items-center gap-2">
+    <>
+      <tr className="hidden border-b border-flour/10 sm:table-row">
+        <td className="flex items-center gap-3 px-4 py-4 text-flour md:px-6">
+          {item.image && (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img
+              src={item.image}
+              alt={item.name}
+              className="h-10 w-10 rounded-ticket object-cover"
+            />
+          )}
+          <span className="break-words">{item.name}</span>
+        </td>
+        <td className="px-4 py-4 text-sm text-flour-dim md:px-6">{item.size}</td>
+        <td className="px-4 py-4">
+          <div className="flex items-center gap-2">
+            <button
+              onClick={() => changeQuantity(-1)}
+              disabled={isSaving || item.qty <= 1}
+              className="stamp h-8 w-8 text-sm text-flour hover:text-tomato disabled:opacity-40"
+              aria-label="Decrease quantity"
+            >
+              −
+            </button>
+            <span className="w-6 text-center font-mono text-flour">{item.qty}</span>
+            <button
+              onClick={() => changeQuantity(1)}
+              disabled={isSaving}
+              className="stamp h-8 w-8 text-sm text-flour hover:text-tomato disabled:opacity-40"
+              aria-label="Increase quantity"
+            >
+              +
+            </button>
+          </div>
+        </td>
+        <td className="px-4 py-4 font-mono text-mozzarella md:px-6">₹{lineTotal}</td>
+        <td className="px-4 py-4 text-right md:px-6">
           <button
-            onClick={() => changeQuantity(-1)}
-            disabled={isSaving || item.qty <= 1}
-            className="stamp w-6 h-6 text-xs text-flour hover:text-tomato disabled:opacity-40"
-            aria-label="Decrease quantity"
-          >
-            −
-          </button>
-          <span className="font-mono text-flour w-6 text-center">
-            {item.qty}
-          </span>
-          <button
-            onClick={() => changeQuantity(1)}
+            onClick={removeItem}
             disabled={isSaving}
-            className="stamp w-6 h-6 text-xs text-flour hover:text-tomato disabled:opacity-40"
-            aria-label="Increase quantity"
+            className="rounded p-2 text-flour-dim transition-colors hover:text-tomato disabled:opacity-40"
+            aria-label="Remove item"
           >
-            +
+            <span aria-hidden="true">×</span>
           </button>
-        </div>
-      </td>
-      <td className="py-4 px-6 font-mono text-mozzarella">₹{lineTotal}</td>
-      {/* Aligning right to match the parent header exactly */}
-      <td className="py-4 px-6 text-right">
-        <button
-          onClick={() =>
-            saveItems(
-              cartItems.filter(
-                (cartItem) =>
-                  cartItem._id !== item._id || cartItem.size !== item.size
-              )
-            )
-          }
-          disabled={isSaving}
-          className="text-flour-dim hover:text-tomato transition-colors duration-150 p-1 disabled:opacity-40"
-          aria-label="Remove item"
-        >
-          <svg 
-            className="inline-block" 
-            width="15" 
-            height="15" 
-            viewBox="0 0 24 24" 
-            fill="none" 
-            stroke="currentColor" 
-            strokeWidth="2" 
-            strokeLinecap="round" 
-            strokeLinejoin="round"
-          >
-            <polyline points="3 6 5 6 21 6"/>
-            <path d="M19 6l-1 14H6L5 6"/>
-            <path d="M9 6V4h6v2"/>
-            {/* Bin lines inside the trash can */}
-            <line x1="10" y1="11" x2="10" y2="17"/>
-            <line x1="14" y1="11" x2="14" y2="17"/>
-          </svg>
-        </button>
-      </td>
-    </tr>
+        </td>
+      </tr>
+
+      <tr className="border-b border-flour/10 last:border-b-0 sm:hidden">
+        <td colSpan={5} className="p-3">
+          <div className="flex min-w-0 gap-3">
+            {item.image && (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img
+                src={item.image}
+                alt={item.name}
+                className="h-16 w-16 shrink-0 rounded-ticket object-cover"
+              />
+            )}
+            <div className="min-w-0 flex-1">
+              <div className="flex items-start justify-between gap-2">
+                <h2 className="break-words text-sm font-semibold leading-5 text-flour">
+                  {item.name}
+                </h2>
+                <button
+                  onClick={removeItem}
+                  disabled={isSaving}
+                  className="shrink-0 rounded px-2 py-1 text-xs text-flour-dim hover:text-tomato disabled:opacity-40"
+                  aria-label={`Remove ${item.name}`}
+                >
+                  Remove
+                </button>
+              </div>
+              <p className="mt-1 text-xs text-flour-dim">
+                {item.size} · ₹{item.unitPrice} each
+              </p>
+              <div className="mt-3 flex items-center justify-between gap-2">
+                <div className="flex items-center gap-2">
+                  <button
+                    onClick={() => changeQuantity(-1)}
+                    disabled={isSaving || item.qty <= 1}
+                    className="stamp h-9 w-9 text-sm text-flour hover:text-tomato disabled:opacity-40"
+                    aria-label="Decrease quantity"
+                  >
+                    −
+                  </button>
+                  <span className="w-6 text-center font-mono text-flour">{item.qty}</span>
+                  <button
+                    onClick={() => changeQuantity(1)}
+                    disabled={isSaving}
+                    className="stamp h-9 w-9 text-sm text-flour hover:text-tomato disabled:opacity-40"
+                    aria-label="Increase quantity"
+                  >
+                    +
+                  </button>
+                </div>
+                <span className="shrink-0 font-mono font-semibold text-mozzarella">
+                  ₹{lineTotal}
+                </span>
+              </div>
+            </div>
+          </div>
+        </td>
+      </tr>
+    </>
   );
 };
 
